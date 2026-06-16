@@ -1,0 +1,53 @@
+name: API Tests Pipeline
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test:
+    timeout-minutes: 60
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Repository
+      uses: actions/checkout@v4
+
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: lts/*
+
+    - name: Install Dependencies
+      run: npm ci
+
+    - name: Install Playwright Browsers
+      run: npx playwright install --with-deps
+
+    - name: Run Tests (QA Environment)
+      run: npm run test:qa
+      env:
+        # Inject your pipeline secrets here for real runs
+        # TRELLO_API_KEY: ${{ secrets.TRELLO_API_KEY }}
+        # TRELLO_API_TOKEN: ${{ secrets.TRELLO_API_TOKEN }}
+        # GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        CI: true
+
+    - name: 🤖 Auto-Triage Failures with AI
+      if: failure()
+      run: |
+        npm run triage
+        echo "Printing AI Triage Report to console:"
+        cat reports/AI_TRIAGE_REPORT.md
+      env:
+        GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+    - name: Upload Playwright HTML Report
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: playwright-report
+        path: playwright-report/
+        retention-days: 14

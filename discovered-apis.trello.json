@@ -1,0 +1,215 @@
+[
+  {
+    "name": "Test GET /1/members/me",
+    "type": "api",
+    "method": "GET",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/members/me",
+    "fullUrl": "https://api.trello.com/1/members/me",
+    "queryParams": {},
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:00:00.000Z",
+    "description": "Get current Trello member profile (Verifies Authentication)"
+  },
+  {
+    "name": "Test GET /1/boards/{id}",
+    "type": "api",
+    "method": "GET",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/boards/{trelloBoardId}",
+    "fullUrl": "https://api.trello.com/1/boards/{trelloBoardId}",
+    "queryParams": {},
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:05:00.000Z",
+    "description": "Get a Trello Board by ID",
+    "expectedSchema": {
+      "id": "string",
+      "name": "string",
+      "desc": "string",
+      "closed": "boolean",
+      "url": "string"
+    }
+  },
+  {
+    "name": "Test POST /1/boards/",
+    "type": "api",
+    "method": "POST",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/boards/",
+    "fullUrl": "https://api.trello.com/1/boards/",
+    "queryParams": {
+      "name": "Playwright Automation Board"
+    },
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:10:00.000Z",
+    "description": "Create a new Trello Board"
+  },
+  {
+    "name": "Test PUT /1/boards/{id}",
+    "type": "api",
+    "method": "PUT",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/boards/{trelloBoardId}",
+    "fullUrl": "https://api.trello.com/1/boards/{trelloBoardId}",
+    "queryParams": {
+      "desc": "This board description was updated by Playwright Automation"
+    },
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:12:00.000Z",
+    "description": "Update a Trello Board"
+  },
+  {
+    "name": "Test DELETE /1/boards/{id}",
+    "type": "api",
+    "method": "DELETE",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/boards/{trelloBoardId}",
+    "fullUrl": "https://api.trello.com/1/boards/{trelloBoardId}",
+    "queryParams": {},
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:15:00.000Z",
+    "description": "Delete a Trello Board"
+  },
+  {
+    "name": "Test GET /1/boards/{id}/lists",
+    "type": "api",
+    "method": "GET",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/boards/{trelloBoardId}/lists",
+    "fullUrl": "https://api.trello.com/1/boards/{trelloBoardId}/lists",
+    "queryParams": {},
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:18:00.000Z",
+    "description": "Get the Lists on a Trello Board"
+  },
+  {
+    "name": "Test POST /1/lists",
+    "type": "api",
+    "method": "POST",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/lists",
+    "fullUrl": "https://api.trello.com/1/lists",
+    "queryParams": {
+      "name": "Playwright Automation List",
+      "idBoard": ""
+    },
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:20:00.000Z",
+    "description": "Create a new Trello List on a Board"
+  },
+  {
+    "name": "Test PUT /1/lists/{id}",
+    "type": "api",
+    "method": "PUT",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/lists/{trelloListId}",
+    "fullUrl": "https://api.trello.com/1/lists/{trelloListId}",
+    "queryParams": {
+      "name": "Updated Playwright List"
+    },
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:25:00.000Z",
+    "description": "Update a Trello List"
+  },
+  {
+    "name": "Test POST /1/cards",
+    "type": "api",
+    "method": "POST",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/cards",
+    "fullUrl": "https://api.trello.com/1/cards",
+    "queryParams": {
+      "name": "Playwright Automation Card",
+      "idList": ""
+    },
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:30:00.000Z",
+    "description": "Create a new Trello Card in a List"
+  },
+  {
+    "name": "Test PUT /1/cards/{id}",
+    "type": "api",
+    "method": "PUT",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/cards/{trelloCardId}",
+    "fullUrl": "https://api.trello.com/1/cards/{trelloCardId}",
+    "queryParams": {
+      "name": "Updated Playwright Card"
+    },
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:35:00.000Z",
+    "description": "Update a Trello Card"
+  },
+  {
+    "name": "Test DELETE /1/cards/{id}",
+    "type": "api",
+    "method": "DELETE",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/cards/{trelloCardId}",
+    "fullUrl": "https://api.trello.com/1/cards/{trelloCardId}",
+    "queryParams": {},
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:40:00.000Z",
+    "description": "Delete a Trello Card"
+  },
+  {
+    "name": "Test GET /1/boards/{id}/actions",
+    "type": "api",
+    "method": "GET",
+    "service": "trello",
+    "baseUrl": "https://api.trello.com",
+    "endpoint": "/1/boards/{trelloBoardId}/actions",
+    "fullUrl": "https://api.trello.com/1/boards/{trelloBoardId}/actions",
+    "queryParams": {},
+    "headers": {
+      "Accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-06-05T10:45:00.000Z",
+    "description": "Get Actions for a Trello Board"
+  }
+]

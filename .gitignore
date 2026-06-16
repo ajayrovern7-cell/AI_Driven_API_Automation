@@ -1,0 +1,31 @@
+
+# Dependencies
+node_modules/
+
+# Playwright specific
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Authentication, Sessions & Secrets
+/auth.json
+/playwright/.auth/
+.env
+.env.*
+.env.local
+.token
+
+# Dynamic State & Generated Files
+.dynamic-state.json
+/data/api-discovery-stats.json
+
+# Generated Reports & Logs
+/reports/
+*.log
+
+# OS-specific
+.DS_Store
+
+# IDE
+.vscode/

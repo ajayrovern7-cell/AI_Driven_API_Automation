@@ -1,0 +1,1343 @@
+{
+  "config": {
+    "configFile": "/Users/ajaynallabothula/playwright-ai-project/playwright.config.ts",
+    "rootDir": "/Users/ajaynallabothula/playwright-ai-project/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 6
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/ajaynallabothula/playwright-ai-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "petstore",
+        "name": "petstore",
+        "testDir": "/Users/ajaynallabothula/playwright-ai-project/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/petstore\\/.*\\.spec\\.ts/"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/ajaynallabothula/playwright-ai-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "trello",
+        "name": "trello",
+        "testDir": "/Users/ajaynallabothula/playwright-ai-project/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/trello\\/.*\\.spec\\.ts/"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "open": "on-failure",
+          "outputFolder": "playwright-report",
+          "host": "0.0.0.0",
+          "port": 9223
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "trello/test-delete-1-boards-trelloboardid.spec.ts",
+      "file": "trello/test-delete-1-boards-trelloboardid.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 boards {trelloBoardId}",
+          "file": "trello/test-delete-1-boards-trelloboardid.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] DELETE /1/boards/{trelloBoardId} - @DDelete",
+              "ok": false,
+              "tags": [
+                "DDelete"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30039,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-delete-1-boards-trelloboardid.spec.ts",
+                            "column": 38,
+                            "line": 142
+                          },
+                          "message": "Error: apiRequestContext.post: Request context disposed.\nCall log:\n\u001b[2m  - → POST https://api.trello.com/1/boards/?key=pca7f73a921ba20900cf00b54e445aa40e&token=ATTA778675831f6f7dd5c5091bd4bdb226d806b0f0d0a5f185b85f3176879a645c1fAA24B491e&name=Temporary+Board+%28DELETE%29\u001b[22m\n\u001b[2m    - user-agent: Playwright/1.59.1 (x64; macOS 26.5) node/24.14\u001b[22m\n\u001b[2m    - accept: application/json\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\u001b[2m    - Content-Type: application/json\u001b[22m\n\u001b[2m    - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3Nzg3NTg2NDEsImlhdCI6MTc3ODc1MTQ0MSwiYXNzb2NpYXRlX2lkIjoiNTllMmVkNTQtM2M5NS00YjEyLTk3YzktODFkZjU5ZDUwZGNhIiwiZW1haWwiOiJhamF5Lm5hbGxhYm90aHVsYUBzZW5lY2FnbG9iYWwuY29tIiwiZnVsbF9uYW1lIjoiQWpheSBOYWxsYWJvdGh1bGEiLCJyb2xlcyI6WyJBc3NvY2lhdGUiXSwiYWNjZXNzIjpbIlJlYWQiXSwiY2xpZW50IjoiSFJNUy1QUk9EIn0.Lr_whuKgw_MgPxzQTL86kc98jWvD6n-vmLLFkv0Gr_c\u001b[22m\n\n\n\u001b[0m \u001b[90m 140 |\u001b[39m     } \u001b[36melse\u001b[39m \u001b[36mif\u001b[39m (apiConfig\u001b[33m.\u001b[39mbaseUrl\u001b[33m.\u001b[39mincludes(\u001b[32m'trello.com'\u001b[39m) \u001b[33m&&\u001b[39m apiConfig\u001b[33m.\u001b[39mendpoint\u001b[33m.\u001b[39mincludes(\u001b[32m'/boards/'\u001b[39m)) {\n \u001b[90m 141 |\u001b[39m       console\u001b[33m.\u001b[39mlog(\u001b[32m'⚙️  Setup: Creating a temporary Trello board to safely test DELETE...'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 142 |\u001b[39m       \u001b[36mconst\u001b[39m setupRes \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m request\u001b[33m.\u001b[39mpost(apiConfig\u001b[33m.\u001b[39mbaseUrl \u001b[33m+\u001b[39m \u001b[32m'/1/boards/'\u001b[39m\u001b[33m,\u001b[39m {\n \u001b[90m     |\u001b[39m                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 143 |\u001b[39m         params\u001b[33m:\u001b[39m { \u001b[33m...\u001b[39mparams\u001b[33m,\u001b[39m name\u001b[33m:\u001b[39m \u001b[32m\"Temporary Board (DELETE)\"\u001b[39m }\n \u001b[90m 144 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 145 |\u001b[39m       \u001b[36mconst\u001b[39m setupData \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m setupRes\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-delete-1-boards-trelloboardid.spec.ts:142:38\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "⚙️  Setup: Creating a temporary Trello board to safely test DELETE...\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: Error: apiRequestContext.post: Request context disposed.\nCall log:\n\u001b[2m  - → POST https://api.trello.com/1/boards/?key=pca7f73a921ba20900cf00b54e445aa40e&token=ATTA778675831f6f7dd5c5091bd4bdb226d806b0f0d0a5f185b85f3176879a645c1fAA24B491e&name=Temporary+Board+%28DELETE%29\u001b[22m\n\u001b[2m    - user-agent: Playwright/1.59.1 (x64; macOS 26.5) node/24.14\u001b[22m\n\u001b[2m    - accept: application/json\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\u001b[2m    - Content-Type: application/json\u001b[22m\n\u001b[2m    - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3Nzg3NTg2NDEsImlhdCI6MTc3ODc1MTQ0MSwiYXNzb2NpYXRlX2lkIjoiNTllMmVkNTQtM2M5NS00YjEyLTk3YzktODFkZjU5ZDUwZGNhIiwiZW1haWwiOiJhamF5Lm5hbGxhYm90aHVsYUBzZW5lY2FnbG9iYWwuY29tIiwiZnVsbF9uYW1lIjoiQWpheSBOYWxsYWJvdGh1bGEiLCJyb2xlcyI6WyJBc3NvY2lhdGUiXSwiYWNjZXNzIjpbIlJlYWQiXSwiY2xpZW50IjoiSFJNUy1QUk9EIn0.Lr_whuKgw_MgPxzQTL86kc98jWvD6n-vmLLFkv0Gr_c\u001b[22m\n\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:08:59.031Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-delete-1-board-6bc3e-rds-trelloBoardId---DDelete-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-delete-1-board-6bc3e-rds-trelloBoardId---DDelete-trello/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "ad7928f35b3b150ea800-85bba1a6ca3d76e518e6",
+              "file": "trello/test-delete-1-boards-trelloboardid.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/test-delete-1-cards-trellocardid.spec.ts",
+      "file": "trello/test-delete-1-cards-trellocardid.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 cards {trelloCardId}",
+          "file": "trello/test-delete-1-cards-trellocardid.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] DELETE /1/cards/{trelloCardId} - @DDelete",
+              "ok": false,
+              "tags": [
+                "DDelete"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 30040,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-delete-1-cards-trellocardid.spec.ts",
+                            "column": 38,
+                            "line": 156
+                          },
+                          "message": "Error: apiRequestContext.post: Request context disposed.\nCall log:\n\u001b[2m  - → POST https://api.trello.com/1/cards?key=pca7f73a921ba20900cf00b54e445aa40e&token=ATTA778675831f6f7dd5c5091bd4bdb226d806b0f0d0a5f185b85f3176879a645c1fAA24B491e&name=Temporary+Card+%28DELETE%29&idList=paste_a_real_list_id_here\u001b[22m\n\u001b[2m    - user-agent: Playwright/1.59.1 (x64; macOS 26.5) node/24.14\u001b[22m\n\u001b[2m    - accept: application/json\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\u001b[2m    - Content-Type: application/json\u001b[22m\n\u001b[2m    - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3Nzg3NTg2NDEsImlhdCI6MTc3ODc1MTQ0MSwiYXNzb2NpYXRlX2lkIjoiNTllMmVkNTQtM2M5NS00YjEyLTk3YzktODFkZjU5ZDUwZGNhIiwiZW1haWwiOiJhamF5Lm5hbGxhYm90aHVsYUBzZW5lY2FnbG9iYWwuY29tIiwiZnVsbF9uYW1lIjoiQWpheSBOYWxsYWJvdGh1bGEiLCJyb2xlcyI6WyJBc3NvY2lhdGUiXSwiYWNjZXNzIjpbIlJlYWQiXSwiY2xpZW50IjoiSFJNUy1QUk9EIn0.Lr_whuKgw_MgPxzQTL86kc98jWvD6n-vmLLFkv0Gr_c\u001b[22m\n\n\n\u001b[0m \u001b[90m 154 |\u001b[39m     } \u001b[36melse\u001b[39m \u001b[36mif\u001b[39m (apiConfig\u001b[33m.\u001b[39mbaseUrl\u001b[33m.\u001b[39mincludes(\u001b[32m'trello.com'\u001b[39m) \u001b[33m&&\u001b[39m apiConfig\u001b[33m.\u001b[39mendpoint\u001b[33m.\u001b[39mincludes(\u001b[32m'/cards/'\u001b[39m)) {\n \u001b[90m 155 |\u001b[39m       console\u001b[33m.\u001b[39mlog(\u001b[32m'⚙️  Setup: Creating a temporary Trello card to safely test DELETE...'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 156 |\u001b[39m       \u001b[36mconst\u001b[39m setupRes \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m request\u001b[33m.\u001b[39mpost(apiConfig\u001b[33m.\u001b[39mbaseUrl \u001b[33m+\u001b[39m \u001b[32m'/1/cards'\u001b[39m\u001b[33m,\u001b[39m {\n \u001b[90m     |\u001b[39m                                      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 157 |\u001b[39m         params\u001b[33m:\u001b[39m { \u001b[33m...\u001b[39mparams\u001b[33m,\u001b[39m name\u001b[33m:\u001b[39m \u001b[32m\"Temporary Card (DELETE)\"\u001b[39m\u001b[33m,\u001b[39m idList\u001b[33m:\u001b[39m testConfig\u001b[33m.\u001b[39mtestData\u001b[33m.\u001b[39mtrelloListId }\n \u001b[90m 158 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 159 |\u001b[39m       \u001b[36mconst\u001b[39m setupData \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m setupRes\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-delete-1-cards-trellocardid.spec.ts:156:38\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "⚙️  Setup: Creating a temporary Trello card to safely test DELETE...\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: Error: apiRequestContext.post: Request context disposed.\nCall log:\n\u001b[2m  - → POST https://api.trello.com/1/cards?key=pca7f73a921ba20900cf00b54e445aa40e&token=ATTA778675831f6f7dd5c5091bd4bdb226d806b0f0d0a5f185b85f3176879a645c1fAA24B491e&name=Temporary+Card+%28DELETE%29&idList=paste_a_real_list_id_here\u001b[22m\n\u001b[2m    - user-agent: Playwright/1.59.1 (x64; macOS 26.5) node/24.14\u001b[22m\n\u001b[2m    - accept: application/json\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\u001b[2m    - Content-Type: application/json\u001b[22m\n\u001b[2m    - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3Nzg3NTg2NDEsImlhdCI6MTc3ODc1MTQ0MSwiYXNzb2NpYXRlX2lkIjoiNTllMmVkNTQtM2M5NS00YjEyLTk3YzktODFkZjU5ZDUwZGNhIiwiZW1haWwiOiJhamF5Lm5hbGxhYm90aHVsYUBzZW5lY2FnbG9iYWwuY29tIiwiZnVsbF9uYW1lIjoiQWpheSBOYWxsYWJvdGh1bGEiLCJyb2xlcyI6WyJBc3NvY2lhdGUiXSwiYWNjZXNzIjpbIlJlYWQiXSwiY2xpZW50IjoiSFJNUy1QUk9EIn0.Lr_whuKgw_MgPxzQTL86kc98jWvD6n-vmLLFkv0Gr_c\u001b[22m\n\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:08:59.019Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-delete-1-cards-b1e79-ards-trelloCardId---DDelete-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-delete-1-cards-b1e79-ards-trelloCardId---DDelete-trello/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "f623d028b6af4120f1a5-a7ffba8a779f4dd5b4b6",
+              "file": "trello/test-delete-1-cards-trellocardid.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/test-get-1-boards-trelloboardid-actions.spec.ts",
+      "file": "trello/test-get-1-boards-trelloboardid-actions.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 boards {trelloBoardId} actions",
+          "file": "trello/test-get-1-boards-trelloboardid-actions.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /1/boards/{trelloBoardId}/actions - @GRead",
+              "ok": false,
+              "tags": [
+                "GRead"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 25269,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid-actions.spec.ts:117:31",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid-actions.spec.ts",
+                          "column": 31,
+                          "line": 117
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 115 |\u001b[39m\n \u001b[90m 116 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 117 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39msuccess)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 118 |\u001b[39m     \u001b[36mconst\u001b[39m responseBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 119 |\u001b[39m     expect(responseBody)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid-actions.spec.ts",
+                            "column": 31,
+                            "line": 117
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n\n\u001b[0m \u001b[90m 115 |\u001b[39m\n \u001b[90m 116 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 117 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39msuccess)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 118 |\u001b[39m     \u001b[36mconst\u001b[39m responseBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 119 |\u001b[39m     expect(responseBody)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid-actions.spec.ts:117:31\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:08:59.001Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-get-1-boards-t-1a1ab-elloBoardId-actions---GRead-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-get-1-boards-t-1a1ab-elloBoardId-actions---GRead-trello/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid-actions.spec.ts",
+                        "column": 31,
+                        "line": 117
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "a3bd293947e6d945ec12-9d0ed7b43c1f7512ac86",
+              "file": "trello/test-get-1-boards-trelloboardid-actions.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/test-get-1-boards-trelloboardid-lists.spec.ts",
+      "file": "trello/test-get-1-boards-trelloboardid-lists.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 boards {trelloBoardId} lists",
+          "file": "trello/test-get-1-boards-trelloboardid-lists.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /1/boards/{trelloBoardId}/lists - @GRead",
+              "ok": false,
+              "tags": [
+                "GRead"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 16647,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid-lists.spec.ts:117:31",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid-lists.spec.ts",
+                          "column": 31,
+                          "line": 117
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 115 |\u001b[39m\n \u001b[90m 116 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 117 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39msuccess)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 118 |\u001b[39m     \u001b[36mconst\u001b[39m responseBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 119 |\u001b[39m     expect(responseBody)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid-lists.spec.ts",
+                            "column": 31,
+                            "line": 117
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n\n\u001b[0m \u001b[90m 115 |\u001b[39m\n \u001b[90m 116 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 117 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39msuccess)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 118 |\u001b[39m     \u001b[36mconst\u001b[39m responseBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 119 |\u001b[39m     expect(responseBody)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid-lists.spec.ts:117:31\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:08:59.027Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-get-1-boards-t-e70dc-trelloBoardId-lists---GRead-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-get-1-boards-t-e70dc-trelloBoardId-lists---GRead-trello/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid-lists.spec.ts",
+                        "column": 31,
+                        "line": 117
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "85a63ff430313821fbd9-1f3a6ee61bdd624eb5b4",
+              "file": "trello/test-get-1-boards-trelloboardid-lists.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/test-get-1-boards-trelloboardid.spec.ts",
+      "file": "trello/test-get-1-boards-trelloboardid.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 boards {trelloBoardId}",
+          "file": "trello/test-get-1-boards-trelloboardid.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /1/boards/{trelloBoardId} - @GRead",
+              "ok": false,
+              "tags": [
+                "GRead"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "timedOut",
+                      "duration": 30043,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid.spec.ts",
+                            "column": 36,
+                            "line": 114
+                          },
+                          "message": "Error: apiRequestContext.get: Request context disposed.\nCall log:\n\u001b[2m  - → GET https://api.trello.com/1/boards/ajayn36?key=pca7f73a921ba20900cf00b54e445aa40e&token=ATTA778675831f6f7dd5c5091bd4bdb226d806b0f0d0a5f185b85f3176879a645c1fAA24B491e\u001b[22m\n\u001b[2m    - user-agent: Playwright/1.59.1 (x64; macOS 26.5) node/24.14\u001b[22m\n\u001b[2m    - accept: application/json\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\u001b[2m    - Content-Type: application/json\u001b[22m\n\u001b[2m    - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3Nzg3NTg2NDEsImlhdCI6MTc3ODc1MTQ0MSwiYXNzb2NpYXRlX2lkIjoiNTllMmVkNTQtM2M5NS00YjEyLTk3YzktODFkZjU5ZDUwZGNhIiwiZW1haWwiOiJhamF5Lm5hbGxhYm90aHVsYUBzZW5lY2FnbG9iYWwuY29tIiwiZnVsbF9uYW1lIjoiQWpheSBOYWxsYWJvdGh1bGEiLCJyb2xlcyI6WyJBc3NvY2lhdGUiXSwiYWNjZXNzIjpbIlJlYWQiXSwiY2xpZW50IjoiSFJNUy1QUk9EIn0.Lr_whuKgw_MgPxzQTL86kc98jWvD6n-vmLLFkv0Gr_c\u001b[22m\n\n\n\u001b[0m \u001b[90m 112 |\u001b[39m\n \u001b[90m 113 |\u001b[39m     \u001b[90m// Make the API request\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 114 |\u001b[39m     \u001b[36mconst\u001b[39m response \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m request\u001b[33m.\u001b[39m\u001b[36mget\u001b[39m(url\u001b[33m,\u001b[39m requestOptions)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 115 |\u001b[39m\n \u001b[90m 116 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n \u001b[90m 117 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39msuccess)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-boards-trelloboardid.spec.ts:114:36\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: Error: apiRequestContext.get: Request context disposed.\nCall log:\n\u001b[2m  - → GET https://api.trello.com/1/boards/ajayn36?key=pca7f73a921ba20900cf00b54e445aa40e&token=ATTA778675831f6f7dd5c5091bd4bdb226d806b0f0d0a5f185b85f3176879a645c1fAA24B491e\u001b[22m\n\u001b[2m    - user-agent: Playwright/1.59.1 (x64; macOS 26.5) node/24.14\u001b[22m\n\u001b[2m    - accept: application/json\u001b[22m\n\u001b[2m    - accept-encoding: gzip,deflate,br\u001b[22m\n\u001b[2m    - Content-Type: application/json\u001b[22m\n\u001b[2m    - Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3Nzg3NTg2NDEsImlhdCI6MTc3ODc1MTQ0MSwiYXNzb2NpYXRlX2lkIjoiNTllMmVkNTQtM2M5NS00YjEyLTk3YzktODFkZjU5ZDUwZGNhIiwiZW1haWwiOiJhamF5Lm5hbGxhYm90aHVsYUBzZW5lY2FnbG9iYWwuY29tIiwiZnVsbF9uYW1lIjoiQWpheSBOYWxsYWJvdGh1bGEiLCJyb2xlcyI6WyJBc3NvY2lhdGUiXSwiYWNjZXNzIjpbIlJlYWQiXSwiY2xpZW50IjoiSFJNUy1QUk9EIn0.Lr_whuKgw_MgPxzQTL86kc98jWvD6n-vmLLFkv0Gr_c\u001b[22m\n\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:08:59.083Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-get-1-boards-t-b3c6d-oards-trelloBoardId---GRead-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-get-1-boards-t-b3c6d-oards-trelloBoardId---GRead-trello/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b74d73b8dc7ab94a5dd4-c73c2c0dd492fa809e32",
+              "file": "trello/test-get-1-boards-trelloboardid.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/test-get-1-members-me.spec.ts",
+      "file": "trello/test-get-1-members-me.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 members me",
+          "file": "trello/test-get-1-members-me.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /1/members/me - @GRead",
+              "ok": false,
+              "tags": [
+                "GRead"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "failed",
+                      "duration": 21147,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-members-me.spec.ts:117:31",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-members-me.spec.ts",
+                          "column": 31,
+                          "line": 117
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 115 |\u001b[39m\n \u001b[90m 116 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 117 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39msuccess)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 118 |\u001b[39m     \u001b[36mconst\u001b[39m responseBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 119 |\u001b[39m     expect(responseBody)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-members-me.spec.ts",
+                            "column": 31,
+                            "line": 117
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n\n\u001b[0m \u001b[90m 115 |\u001b[39m\n \u001b[90m 116 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 117 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39msuccess)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 118 |\u001b[39m     \u001b[36mconst\u001b[39m responseBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 119 |\u001b[39m     expect(responseBody)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 120 |\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-members-me.spec.ts:117:31\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:08:59.117Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-get-1-members--6e481-VE-GET-1-members-me---GRead-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-get-1-members--6e481-VE-GET-1-members-me---GRead-trello/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-get-1-members-me.spec.ts",
+                        "column": 31,
+                        "line": 117
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "9f78472e3e0fa3208841-8e6a1c3fa775a7aad50e",
+              "file": "trello/test-get-1-members-me.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/test-post-1-boards.spec.ts",
+      "file": "trello/test-post-1-boards.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 boards",
+          "file": "trello/test-post-1-boards.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] POST /1/boards/ - @PCreate",
+              "ok": false,
+              "tags": [
+                "PCreate"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 20283,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-boards.spec.ts:126:31",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-boards.spec.ts",
+                          "column": 31,
+                          "line": 126
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 124 |\u001b[39m\n \u001b[90m 125 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 126 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39mcreated)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 127 |\u001b[39m     expect(response\u001b[33m.\u001b[39mok())\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 128 |\u001b[39m\n \u001b[90m 129 |\u001b[39m     \u001b[90m// Optional: Log response for debugging\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-boards.spec.ts",
+                            "column": 31,
+                            "line": 126
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n\n\u001b[0m \u001b[90m 124 |\u001b[39m\n \u001b[90m 125 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 126 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39mcreated)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 127 |\u001b[39m     expect(response\u001b[33m.\u001b[39mok())\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 128 |\u001b[39m\n \u001b[90m 129 |\u001b[39m     \u001b[90m// Optional: Log response for debugging\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-boards.spec.ts:126:31\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:09:16.730Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-post-1-boards--cdffa-IVE-POST-1-boards---PCreate-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-post-1-boards--cdffa-IVE-POST-1-boards---PCreate-trello/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-boards.spec.ts",
+                        "column": 31,
+                        "line": 126
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "f791d0a913cea5d6204e-97d9fa305348c30f1d12",
+              "file": "trello/test-post-1-boards.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/test-post-1-cards.spec.ts",
+      "file": "trello/test-post-1-cards.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 cards",
+          "file": "trello/test-post-1-cards.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] POST /1/cards - @PCreate",
+              "ok": false,
+              "tags": [
+                "PCreate"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 5,
+                      "status": "failed",
+                      "duration": 15449,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-cards.spec.ts:117:31",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-cards.spec.ts",
+                          "column": 31,
+                          "line": 117
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 115 |\u001b[39m\n \u001b[90m 116 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 117 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39mcreated)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 118 |\u001b[39m     expect(response\u001b[33m.\u001b[39mok())\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 119 |\u001b[39m\n \u001b[90m 120 |\u001b[39m     \u001b[90m// Optional: Log response for debugging\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-cards.spec.ts",
+                            "column": 31,
+                            "line": 117
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n\n\u001b[0m \u001b[90m 115 |\u001b[39m\n \u001b[90m 116 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 117 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39mcreated)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 118 |\u001b[39m     expect(response\u001b[33m.\u001b[39mok())\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 119 |\u001b[39m\n \u001b[90m 120 |\u001b[39m     \u001b[90m// Optional: Log response for debugging\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-cards.spec.ts:117:31\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:09:21.571Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-post-1-cards-1-10d6d-TIVE-POST-1-cards---PCreate-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-post-1-cards-1-10d6d-TIVE-POST-1-cards---PCreate-trello/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-cards.spec.ts",
+                        "column": 31,
+                        "line": 117
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "07e310e2a971e47ff4fa-3a67b6fbff605edcca21",
+              "file": "trello/test-post-1-cards.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/test-post-1-lists.spec.ts",
+      "file": "trello/test-post-1-lists.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 lists",
+          "file": "trello/test-post-1-lists.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] POST /1/lists - @PCreate",
+              "ok": false,
+              "tags": [
+                "PCreate"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 16291,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-lists.spec.ts:117:31",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-lists.spec.ts",
+                          "column": 31,
+                          "line": 117
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 115 |\u001b[39m\n \u001b[90m 116 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 117 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39mcreated)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 118 |\u001b[39m     expect(response\u001b[33m.\u001b[39mok())\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 119 |\u001b[39m\n \u001b[90m 120 |\u001b[39m     \u001b[90m// Optional: Log response for debugging\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-lists.spec.ts",
+                            "column": 31,
+                            "line": 117
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n\n\u001b[0m \u001b[90m 115 |\u001b[39m\n \u001b[90m 116 |\u001b[39m     \u001b[90m// Rule 4: Write at least two assertions\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 117 |\u001b[39m     expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(testConfig\u001b[33m.\u001b[39mstatusCodes\u001b[33m.\u001b[39mcreated)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 118 |\u001b[39m     expect(response\u001b[33m.\u001b[39mok())\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m 119 |\u001b[39m\n \u001b[90m 120 |\u001b[39m     \u001b[90m// Optional: Log response for debugging\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-lists.spec.ts:117:31\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m401\u001b[39m\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:09:25.349Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-post-1-lists-1-ee94e-TIVE-POST-1-lists---PCreate-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-post-1-lists-1-ee94e-TIVE-POST-1-lists---PCreate-trello/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-post-1-lists.spec.ts",
+                        "column": 31,
+                        "line": 117
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "926446611a864fb72037-a92e606ca2792bb095d5",
+              "file": "trello/test-post-1-lists.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/test-put-1-boards-trelloboardid.spec.ts",
+      "file": "trello/test-put-1-boards-trelloboardid.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 boards {trelloBoardId}",
+          "file": "trello/test-put-1-boards-trelloboardid.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] PUT /1/boards/{trelloBoardId} - @PUpdate",
+              "ok": false,
+              "tags": [
+                "PUpdate"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 29844,
+                      "error": {
+                        "message": "SyntaxError: Unexpected token 'i', \"invalid key\" is not valid JSON",
+                        "stack": "SyntaxError: Unexpected token 'i', \"invalid key\" is not valid JSON\n    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-boards-trelloboardid.spec.ts:145:25",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-boards-trelloboardid.spec.ts",
+                          "column": 25,
+                          "line": 145
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 143 |\u001b[39m         params\u001b[33m:\u001b[39m { \u001b[33m...\u001b[39mparams\u001b[33m,\u001b[39m name\u001b[33m:\u001b[39m \u001b[32m\"Temporary Board (PUT)\"\u001b[39m }\n \u001b[90m 144 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 145 |\u001b[39m       \u001b[36mconst\u001b[39m setupData \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m setupRes\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 146 |\u001b[39m       url \u001b[33m=\u001b[39m apiConfig\u001b[33m.\u001b[39mbaseUrl \u001b[33m+\u001b[39m \u001b[32m'/1/boards/'\u001b[39m \u001b[33m+\u001b[39m setupData\u001b[33m.\u001b[39mid\u001b[33m;\u001b[39m\n \u001b[90m 147 |\u001b[39m     } \u001b[36melse\u001b[39m \u001b[36mif\u001b[39m (apiConfig\u001b[33m.\u001b[39mbaseUrl\u001b[33m.\u001b[39mincludes(\u001b[32m'trello.com'\u001b[39m) \u001b[33m&&\u001b[39m apiConfig\u001b[33m.\u001b[39mendpoint\u001b[33m.\u001b[39mincludes(\u001b[32m'/lists/'\u001b[39m)) {\n \u001b[90m 148 |\u001b[39m       console\u001b[33m.\u001b[39mlog(\u001b[32m'⚙️  Setup: Creating a temporary Trello list to safely test PUT...'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-boards-trelloboardid.spec.ts",
+                            "column": 25,
+                            "line": 145
+                          },
+                          "message": "SyntaxError: Unexpected token 'i', \"invalid key\" is not valid JSON\n\n\u001b[0m \u001b[90m 143 |\u001b[39m         params\u001b[33m:\u001b[39m { \u001b[33m...\u001b[39mparams\u001b[33m,\u001b[39m name\u001b[33m:\u001b[39m \u001b[32m\"Temporary Board (PUT)\"\u001b[39m }\n \u001b[90m 144 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 145 |\u001b[39m       \u001b[36mconst\u001b[39m setupData \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m setupRes\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 146 |\u001b[39m       url \u001b[33m=\u001b[39m apiConfig\u001b[33m.\u001b[39mbaseUrl \u001b[33m+\u001b[39m \u001b[32m'/1/boards/'\u001b[39m \u001b[33m+\u001b[39m setupData\u001b[33m.\u001b[39mid\u001b[33m;\u001b[39m\n \u001b[90m 147 |\u001b[39m     } \u001b[36melse\u001b[39m \u001b[36mif\u001b[39m (apiConfig\u001b[33m.\u001b[39mbaseUrl\u001b[33m.\u001b[39mincludes(\u001b[32m'trello.com'\u001b[39m) \u001b[33m&&\u001b[39m apiConfig\u001b[33m.\u001b[39mendpoint\u001b[33m.\u001b[39mincludes(\u001b[32m'/lists/'\u001b[39m)) {\n \u001b[90m 148 |\u001b[39m       console\u001b[33m.\u001b[39mlog(\u001b[32m'⚙️  Setup: Creating a temporary Trello list to safely test PUT...'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-boards-trelloboardid.spec.ts:145:25\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "⚙️  Setup: Creating a temporary Trello board to safely test PUT...\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: SyntaxError: Unexpected token 'i', \"invalid key\" is not valid JSON\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:09:30.291Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-put-1-boards-t-9afdd-rds-trelloBoardId---PUpdate-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-put-1-boards-t-9afdd-rds-trelloBoardId---PUpdate-trello/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-boards-trelloboardid.spec.ts",
+                        "column": 25,
+                        "line": 145
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "e4a5b7b5cff17ec4d317-a33cd6e41dddf905e051",
+              "file": "trello/test-put-1-boards-trelloboardid.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/test-put-1-cards-trellocardid.spec.ts",
+      "file": "trello/test-put-1-cards-trellocardid.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 cards {trelloCardId}",
+          "file": "trello/test-put-1-cards-trellocardid.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] PUT /1/cards/{trelloCardId} - @PUpdate",
+              "ok": false,
+              "tags": [
+                "PUpdate"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 29848,
+                      "error": {
+                        "message": "SyntaxError: Unexpected token 'i', \"invalid key\" is not valid JSON",
+                        "stack": "SyntaxError: Unexpected token 'i', \"invalid key\" is not valid JSON\n    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-cards-trellocardid.spec.ts:159:25",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-cards-trellocardid.spec.ts",
+                          "column": 25,
+                          "line": 159
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 157 |\u001b[39m         params\u001b[33m:\u001b[39m { \u001b[33m...\u001b[39mparams\u001b[33m,\u001b[39m name\u001b[33m:\u001b[39m \u001b[32m\"Temporary Card (PUT)\"\u001b[39m\u001b[33m,\u001b[39m idList\u001b[33m:\u001b[39m testConfig\u001b[33m.\u001b[39mtestData\u001b[33m.\u001b[39mtrelloListId }\n \u001b[90m 158 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 159 |\u001b[39m       \u001b[36mconst\u001b[39m setupData \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m setupRes\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 160 |\u001b[39m       url \u001b[33m=\u001b[39m apiConfig\u001b[33m.\u001b[39mbaseUrl \u001b[33m+\u001b[39m \u001b[32m'/1/cards/'\u001b[39m \u001b[33m+\u001b[39m setupData\u001b[33m.\u001b[39mid\u001b[33m;\u001b[39m\n \u001b[90m 161 |\u001b[39m     }\n \u001b[90m 162 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-cards-trellocardid.spec.ts",
+                            "column": 25,
+                            "line": 159
+                          },
+                          "message": "SyntaxError: Unexpected token 'i', \"invalid key\" is not valid JSON\n\n\u001b[0m \u001b[90m 157 |\u001b[39m         params\u001b[33m:\u001b[39m { \u001b[33m...\u001b[39mparams\u001b[33m,\u001b[39m name\u001b[33m:\u001b[39m \u001b[32m\"Temporary Card (PUT)\"\u001b[39m\u001b[33m,\u001b[39m idList\u001b[33m:\u001b[39m testConfig\u001b[33m.\u001b[39mtestData\u001b[33m.\u001b[39mtrelloListId }\n \u001b[90m 158 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 159 |\u001b[39m       \u001b[36mconst\u001b[39m setupData \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m setupRes\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 160 |\u001b[39m       url \u001b[33m=\u001b[39m apiConfig\u001b[33m.\u001b[39mbaseUrl \u001b[33m+\u001b[39m \u001b[32m'/1/cards/'\u001b[39m \u001b[33m+\u001b[39m setupData\u001b[33m.\u001b[39mid\u001b[33m;\u001b[39m\n \u001b[90m 161 |\u001b[39m     }\n \u001b[90m 162 |\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-cards-trellocardid.spec.ts:159:25\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "⚙️  Setup: Creating a temporary Trello card to safely test PUT...\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: SyntaxError: Unexpected token 'i', \"invalid key\" is not valid JSON\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:09:30.288Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-put-1-cards-tr-a2f98-ards-trelloCardId---PUpdate-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-put-1-cards-tr-a2f98-ards-trelloCardId---PUpdate-trello/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-cards-trellocardid.spec.ts",
+                        "column": 25,
+                        "line": 159
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "42f51b395208d4dd6a0d-505fca041d8e0252d46b",
+              "file": "trello/test-put-1-cards-trellocardid.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/test-put-1-lists-trellolistid.spec.ts",
+      "file": "trello/test-put-1-lists-trellolistid.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "1 lists {trelloListId}",
+          "file": "trello/test-put-1-lists-trellolistid.spec.ts",
+          "line": 45,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] PUT /1/lists/{trelloListId} - @PUpdate",
+              "ok": false,
+              "tags": [
+                "PUpdate"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 4,
+                      "status": "timedOut",
+                      "duration": 30327,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-lists-trellolistid.spec.ts",
+                            "column": 25,
+                            "line": 152
+                          },
+                          "message": "SyntaxError: Unexpected token 'i', \"invalid key\" is not valid JSON\n\n\u001b[0m \u001b[90m 150 |\u001b[39m         params\u001b[33m:\u001b[39m { \u001b[33m...\u001b[39mparams\u001b[33m,\u001b[39m name\u001b[33m:\u001b[39m \u001b[32m\"Temporary List (PUT)\"\u001b[39m\u001b[33m,\u001b[39m idBoard\u001b[33m:\u001b[39m testConfig\u001b[33m.\u001b[39mtestData\u001b[33m.\u001b[39mtrelloBoardId }\n \u001b[90m 151 |\u001b[39m       })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 152 |\u001b[39m       \u001b[36mconst\u001b[39m setupData \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m setupRes\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 153 |\u001b[39m       url \u001b[33m=\u001b[39m apiConfig\u001b[33m.\u001b[39mbaseUrl \u001b[33m+\u001b[39m \u001b[32m'/1/lists/'\u001b[39m \u001b[33m+\u001b[39m setupData\u001b[33m.\u001b[39mid\u001b[33m;\u001b[39m\n \u001b[90m 154 |\u001b[39m     } \u001b[36melse\u001b[39m \u001b[36mif\u001b[39m (apiConfig\u001b[33m.\u001b[39mbaseUrl\u001b[33m.\u001b[39mincludes(\u001b[32m'trello.com'\u001b[39m) \u001b[33m&&\u001b[39m apiConfig\u001b[33m.\u001b[39mendpoint\u001b[33m.\u001b[39mincludes(\u001b[32m'/cards/'\u001b[39m)) {\n \u001b[90m 155 |\u001b[39m       console\u001b[33m.\u001b[39mlog(\u001b[32m'⚙️  Setup: Creating a temporary Trello card to safely test PUT...'\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/test-put-1-lists-trellolistid.spec.ts:152:25\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "⚙️  Setup: Creating a temporary Trello list to safely test PUT...\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "❌ Test failed: SyntaxError: Unexpected token 'i', \"invalid key\" is not valid JSON\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:09:30.345Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-put-1-lists-tr-14e07-ists-trelloListId---PUpdate-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-test-put-1-lists-tr-14e07-ists-trelloListId---PUpdate-trello/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "c27d004677262425b3b5-b3deda0e681baacdcf36",
+              "file": "trello/test-put-1-lists-trellolistid.spec.ts",
+              "line": 46,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "trello/trello-board-lifecycle.spec.ts",
+      "file": "trello/trello-board-lifecycle.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Trello Board - Isolated Data Lifecycle",
+          "file": "trello/trello-board-lifecycle.spec.ts",
+          "line": 48,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should create, update, and then delete a board",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 22980,
+                      "error": {
+                        "message": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+                        "stack": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON\n    at createBoard (/Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts:26:26)\n    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts:64:23",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts",
+                          "column": 26,
+                          "line": 26
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 24 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m     expect(response\u001b[33m.\u001b[39mok()\u001b[33m,\u001b[39m \u001b[32m`Failed to create board. Status: ${response.status()}`\u001b[39m)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mconst\u001b[39m responseBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m`- Created board with ID: ${responseBody.id}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mreturn\u001b[39m responseBody\u001b[33m.\u001b[39mid\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m }\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts",
+                            "column": 26,
+                            "line": 26
+                          },
+                          "message": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON\n\n\u001b[0m \u001b[90m 24 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m     expect(response\u001b[33m.\u001b[39mok()\u001b[33m,\u001b[39m \u001b[32m`Failed to create board. Status: ${response.status()}`\u001b[39m)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mconst\u001b[39m responseBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m`- Created board with ID: ${responseBody.id}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mreturn\u001b[39m responseBody\u001b[33m.\u001b[39mid\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m }\u001b[0m\n\u001b[2m    at createBoard (/Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts:26:26)\u001b[22m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts:64:23\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:09:38.044Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-trello-board-lifecy-4f281-ate-and-then-delete-a-board-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-trello-board-lifecy-4f281-ate-and-then-delete-a-board-trello/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts",
+                        "column": 26,
+                        "line": 26
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27735367d91aa81b65a6-430f5f9e57b9d5d91e3a",
+              "file": "trello/trello-board-lifecycle.spec.ts",
+              "line": 57,
+              "column": 9
+            },
+            {
+              "title": "should create and then delete a board",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "trello",
+                  "projectName": "trello",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4754,
+                      "error": {
+                        "message": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+                        "stack": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON\n    at createBoard (/Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts:26:26)\n    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts:99:25",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts",
+                          "column": 26,
+                          "line": 26
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 24 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m     expect(response\u001b[33m.\u001b[39mok()\u001b[33m,\u001b[39m \u001b[32m`Failed to create board. Status: ${response.status()}`\u001b[39m)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mconst\u001b[39m responseBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m`- Created board with ID: ${responseBody.id}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mreturn\u001b[39m responseBody\u001b[33m.\u001b[39mid\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m }\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts",
+                            "column": 26,
+                            "line": 26
+                          },
+                          "message": "SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON\n\n\u001b[0m \u001b[90m 24 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 25 |\u001b[39m     expect(response\u001b[33m.\u001b[39mok()\u001b[33m,\u001b[39m \u001b[32m`Failed to create board. Status: ${response.status()}`\u001b[39m)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 26 |\u001b[39m     \u001b[36mconst\u001b[39m responseBody \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 27 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m`- Created board with ID: ${responseBody.id}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mreturn\u001b[39m responseBody\u001b[33m.\u001b[39mid\u001b[33m;\u001b[39m\n \u001b[90m 29 |\u001b[39m }\u001b[0m\n\u001b[2m    at createBoard (/Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts:26:26)\u001b[22m\n\u001b[2m    at /Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts:99:25\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-15T12:10:02.045Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-trello-board-lifecy-f442e-ate-and-then-delete-a-board-trello/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/trello-trello-board-lifecy-f442e-ate-and-then-delete-a-board-trello/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/trello/trello-board-lifecycle.spec.ts",
+                        "column": 26,
+                        "line": 26
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "27735367d91aa81b65a6-420bf07e38d68e09d5e4",
+              "file": "trello/trello-board-lifecycle.spec.ts",
+              "line": 96,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-06-15T12:08:57.065Z",
+    "duration": 69829.925,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 14,
+    "flaky": 0
+  }
+}

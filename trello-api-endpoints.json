@@ -1,0 +1,486 @@
+{
+  "api": {
+    "baseUrl": "https://api.trello.com/1",
+    "endpoints": {
+      "actions": [
+        {
+          "name": "Get an Action",
+          "method": "GET",
+          "path": "/actions/{id}",
+          "description": "Get an Action",
+          "params": {
+            "id": "The ID of the action"
+          }
+        },
+        {
+          "name": "Update an Action",
+          "method": "PUT",
+          "path": "/actions/{id}",
+          "description": "Update a specific Action. Only comment actions can be updated.",
+          "params": {
+            "id": "The ID of the action",
+            "text": "The new text for the action"
+          }
+        },
+        {
+          "name": "Delete an Action",
+          "method": "DELETE",
+          "path": "/actions/{id}",
+          "description": "Delete a specific action. Only comment actions can be deleted.",
+          "params": {
+            "id": "The ID of the action"
+          }
+        }
+      ],
+      "boards": [
+        {
+          "name": "Create a Board",
+          "method": "POST",
+          "path": "/boards",
+          "description": "Create a new board",
+          "params": {
+            "name": "The name of the new board (required)",
+            "defaultLists": "Whether to add the default set of lists to a board (default: true)",
+            "desc": "A new description for the board",
+            "idOrganization": "The ID of the organization to add the board to"
+          }
+        },
+        {
+          "name": "Get a Board",
+          "method": "GET",
+          "path": "/boards/{id}",
+          "description": "Request a single board",
+          "params": {
+            "id": "The ID of the board"
+          }
+        },
+        {
+          "name": "Update a Board",
+          "method": "PUT",
+          "path": "/boards/{id}",
+          "description": "Update an existing board by id",
+          "params": {
+            "id": "The ID of the board",
+            "name": "The new name for the board",
+            "desc": "The new description for the board"
+          }
+        },
+        {
+          "name": "Delete a Board",
+          "method": "DELETE",
+          "path": "/boards/{id}",
+          "description": "Delete a board",
+          "params": {
+            "id": "The ID of the board"
+          }
+        },
+        {
+          "name": "Get Lists on a Board",
+          "method": "GET",
+          "path": "/boards/{id}/lists",
+          "description": "Get the Lists on a Board",
+          "params": {
+            "id": "The ID of the board"
+          }
+        },
+        {
+          "name": "Create a List on a Board",
+          "method": "POST",
+          "path": "/boards/{id}/lists",
+          "description": "Create a new List on a Board",
+          "params": {
+            "id": "The ID of the board",
+            "name": "The name of the list (required)",
+            "pos": "The position of the list (top, bottom, or numeric position)"
+          }
+        },
+        {
+          "name": "Get Cards on a Board",
+          "method": "GET",
+          "path": "/boards/{id}/cards",
+          "description": "Get all of the open Cards on a Board",
+          "params": {
+            "id": "The ID of the board"
+          }
+        },
+        {
+          "name": "Get Actions of a Board",
+          "method": "GET",
+          "path": "/boards/{id}/actions",
+          "description": "Get all of the actions of a Board",
+          "params": {
+            "id": "The ID of the board"
+          }
+        },
+        {
+          "name": "Get Members of a Board",
+          "method": "GET",
+          "path": "/boards/{id}/members",
+          "description": "Get the Members for a board",
+          "params": {
+            "id": "The ID of the board"
+          }
+        },
+        {
+          "name": "Add a Member to a Board",
+          "method": "PUT",
+          "path": "/boards/{id}/members/{memberId}",
+          "description": "Add a member to the board",
+          "params": {
+            "id": "The ID of the board",
+            "memberId": "The ID of the member",
+            "type": "The type of member (normal, admin, observer)"
+          }
+        },
+        {
+          "name": "Remove Member from Board",
+          "method": "DELETE",
+          "path": "/boards/{id}/members/{memberId}",
+          "description": "Remove a member from the board",
+          "params": {
+            "id": "The ID of the board",
+            "memberId": "The ID of the member"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "name": "Create a new Card",
+          "method": "POST",
+          "path": "/cards",
+          "description": "Create a new card",
+          "params": {
+            "idList": "The ID of the list to add the card to (required)",
+            "name": "The name of the card (required)",
+            "desc": "The description of the card",
+            "pos": "The position of the card (top, bottom, or numeric position)"
+          }
+        },
+        {
+          "name": "Get a Card",
+          "method": "GET",
+          "path": "/cards/{id}",
+          "description": "Get a card by its ID",
+          "params": {
+            "id": "The ID of the card"
+          }
+        },
+        {
+          "name": "Update a Card",
+          "method": "PUT",
+          "path": "/cards/{id}",
+          "description": "Update a card",
+          "params": {
+            "id": "The ID of the card",
+            "name": "The new name for the card",
+            "desc": "The new description for the card"
+          }
+        },
+        {
+          "name": "Delete a Card",
+          "method": "DELETE",
+          "path": "/cards/{id}",
+          "description": "Delete a Card",
+          "params": {
+            "id": "The ID of the card"
+          }
+        },
+        {
+          "name": "Add a Member to a Card",
+          "method": "POST",
+          "path": "/cards/{id}/members",
+          "description": "Add a member to a card",
+          "params": {
+            "id": "The ID of the card",
+            "value": "The ID of the member to add"
+          }
+        },
+        {
+          "name": "Remove a Member from a Card",
+          "method": "DELETE",
+          "path": "/cards/{id}/members/{memberId}",
+          "description": "Remove a member from a card",
+          "params": {
+            "id": "The ID of the card",
+            "memberId": "The ID of the member"
+          }
+        },
+        {
+          "name": "Add a Label to a Card",
+          "method": "POST",
+          "path": "/cards/{id}/labels",
+          "description": "Add a label to a card",
+          "params": {
+            "id": "The ID of the card",
+            "value": "The ID of the label to add"
+          }
+        },
+        {
+          "name": "Remove a Label from a Card",
+          "method": "DELETE",
+          "path": "/cards/{id}/labels/{labelId}",
+          "description": "Remove a label from a card",
+          "params": {
+            "id": "The ID of the card",
+            "labelId": "The ID of the label"
+          }
+        },
+        {
+          "name": "Add a new comment to a Card",
+          "method": "POST",
+          "path": "/cards/{id}/actions/comments",
+          "description": "Add a new comment to a card",
+          "params": {
+            "id": "The ID of the card",
+            "text": "The comment text (required)"
+          }
+        },
+        {
+          "name": "Delete a comment on a Card",
+          "method": "DELETE",
+          "path": "/cards/{id}/actions/{actionId}/comments",
+          "description": "Delete a comment",
+          "params": {
+            "id": "The ID of the card",
+            "actionId": "The ID of the comment action"
+          }
+        }
+      ],
+      "checklists": [
+        {
+          "name": "Create a Checklist",
+          "method": "POST",
+          "path": "/checklists",
+          "description": "Create a new checklist",
+          "params": {
+            "idCard": "The ID of the card to add the checklist to (required)",
+            "name": "The name of the checklist",
+            "pos": "The position of the checklist"
+          }
+        },
+        {
+          "name": "Get a Checklist",
+          "method": "GET",
+          "path": "/checklists/{id}",
+          "description": "Get a checklist",
+          "params": {
+            "id": "The ID of the checklist"
+          }
+        },
+        {
+          "name": "Update a Checklist",
+          "method": "PUT",
+          "path": "/checklists/{id}",
+          "description": "Update an existing checklist",
+          "params": {
+            "id": "The ID of the checklist",
+            "name": "The new name for the checklist"
+          }
+        },
+        {
+          "name": "Delete a Checklist",
+          "method": "DELETE",
+          "path": "/checklists/{id}",
+          "description": "Delete a checklist",
+          "params": {
+            "id": "The ID of the checklist"
+          }
+        },
+        {
+          "name": "Create Checkitem on Checklist",
+          "method": "POST",
+          "path": "/checklists/{id}/checkItems",
+          "description": "Create a new check item on a checklist",
+          "params": {
+            "id": "The ID of the checklist",
+            "name": "The name of the check item (required)"
+          }
+        },
+        {
+          "name": "Delete Checkitem from Checklist",
+          "method": "DELETE",
+          "path": "/checklists/{id}/checkItems/{checkItemId}",
+          "description": "Remove an item from a checklist",
+          "params": {
+            "id": "The ID of the checklist",
+            "checkItemId": "The ID of the check item"
+          }
+        }
+      ],
+      "lists": [
+        {
+          "name": "Get a List",
+          "method": "GET",
+          "path": "/lists/{id}",
+          "description": "Get a list",
+          "params": {
+            "id": "The ID of the list"
+          }
+        },
+        {
+          "name": "Update a List",
+          "method": "PUT",
+          "path": "/lists/{id}",
+          "description": "Update a list",
+          "params": {
+            "id": "The ID of the list",
+            "name": "The new name for the list"
+          }
+        },
+        {
+          "name": "Create a new List",
+          "method": "POST",
+          "path": "/lists",
+          "description": "Create a new list",
+          "params": {
+            "idBoard": "The ID of the board (required)",
+            "name": "The name of the list (required)",
+            "pos": "The position of the list"
+          }
+        },
+        {
+          "name": "Get Cards in a List",
+          "method": "GET",
+          "path": "/lists/{id}/cards",
+          "description": "Get cards in a list",
+          "params": {
+            "id": "The ID of the list"
+          }
+        }
+      ],
+      "members": [
+        {
+          "name": "Get a Member",
+          "method": "GET",
+          "path": "/members/{id}",
+          "description": "Get a member",
+          "params": {
+            "id": "The ID or username of the member"
+          }
+        },
+        {
+          "name": "Update a Member",
+          "method": "PUT",
+          "path": "/members/{id}",
+          "description": "Update a member",
+          "params": {
+            "id": "The ID of the member",
+            "fullName": "The full name of the member"
+          }
+        },
+        {
+          "name": "Get Boards that Member belongs to",
+          "method": "GET",
+          "path": "/members/{id}/boards",
+          "description": "Get boards that a member belongs to",
+          "params": {
+            "id": "The ID of the member"
+          }
+        },
+        {
+          "name": "Get Cards the Member is on",
+          "method": "GET",
+          "path": "/members/{id}/cards",
+          "description": "Get cards that a member is on",
+          "params": {
+            "id": "The ID of the member"
+          }
+        }
+      ],
+      "labels": [
+        {
+          "name": "Get a Label",
+          "method": "GET",
+          "path": "/labels/{id}",
+          "description": "Get a label",
+          "params": {
+            "id": "The ID of the label"
+          }
+        },
+        {
+          "name": "Update a Label",
+          "method": "PUT",
+          "path": "/labels/{id}",
+          "description": "Update a label",
+          "params": {
+            "id": "The ID of the label",
+            "name": "The new name for the label",
+            "color": "The color of the label"
+          }
+        },
+        {
+          "name": "Delete a Label",
+          "method": "DELETE",
+          "path": "/labels/{id}",
+          "description": "Delete a label",
+          "params": {
+            "id": "The ID of the label"
+          }
+        },
+        {
+          "name": "Create a Label",
+          "method": "POST",
+          "path": "/labels",
+          "description": "Create a new label",
+          "params": {
+            "idBoard": "The ID of the board (required)",
+            "name": "The name of the label",
+            "color": "The color of the label"
+          }
+        }
+      ],
+      "organizations": [
+        {
+          "name": "Create a new Organization",
+          "method": "POST",
+          "path": "/organizations",
+          "description": "Create a new organization",
+          "params": {
+            "displayName": "The display name of the organization (required)"
+          }
+        },
+        {
+          "name": "Get an Organization",
+          "method": "GET",
+          "path": "/organizations/{id}",
+          "description": "Get an organization",
+          "params": {
+            "id": "The ID or name of the organization"
+          }
+        },
+        {
+          "name": "Update an Organization",
+          "method": "PUT",
+          "path": "/organizations/{id}",
+          "description": "Update an organization",
+          "params": {
+            "id": "The ID of the organization",
+            "displayName": "The new display name"
+          }
+        },
+        {
+          "name": "Delete an Organization",
+          "method": "DELETE",
+          "path": "/organizations/{id}",
+          "description": "Delete an organization",
+          "params": {
+            "id": "The ID of the organization"
+          }
+        },
+        {
+          "name": "Get Boards in an Organization",
+          "method": "GET",
+          "path": "/organizations/{id}/boards",
+          "description": "Get boards in an organization",
+          "params": {
+            "id": "The ID of the organization"
+          }
+        }
+      ]
+    },
+    "authParams": {
+      "key": "Your Trello API key",
+      "token": "Your Trello API token"
+    }
+  }
+}

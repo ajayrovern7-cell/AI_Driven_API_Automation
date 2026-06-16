@@ -1,0 +1,25 @@
+{
+  "lists": {
+    "create": {
+      "name": "Test List",
+      "pos": "top"
+    }
+  },
+  "cards": {
+    "create": {
+      "name": "Test Card",
+      "desc": "A test card",
+      "pos": "top"
+    },
+    "update": {
+      "name": "Updated Test Card",
+      "desc": "Updated description"
+    }
+  },
+  "labels": {
+    "create": {
+      "name": "Test Label",
+      "color": "red"
+    }
+  }
+}

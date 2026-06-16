@@ -1,0 +1,45 @@
+{
+  "name": "playwright-ai-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rm -rf reports/ test-results/ playwright-report/ .dynamic-state.json",
+    "test": "playwright test",
+    "report": "playwright show-report",
+    "triage": "node utils/ai-triage.js",
+    "heal": "npm test || npm run triage",
+    "retry": "playwright test --retries=2",
+    "ui": "playwright test --ui",
+    "debug": "playwright test --debug",
+    "spy": "node scripts/spy.js",
+    "ingest": "node scripts/ingest-swagger.js",
+    "generate": "node scripts/generate-tests-fast.js",
+    "test:petstore": "playwright test --project=petstore",
+    "test:petstore:dev": "cross-env TEST_ENV=dev playwright test --project=petstore",
+    "test:trello": "playwright test --project=trello",
+    "test:trello:dev": "cross-env TEST_ENV=dev playwright test --project=trello",
+    "test:dev": "cross-env TEST_ENV=dev playwright test",
+    "test:qa": "cross-env TEST_ENV=qa playwright test",
+    "test:uat": "cross-env TEST_ENV=uat playwright test",
+    "test:prod": "cross-env TEST_ENV=prod playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "cross-env": "^7.0.3"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "dotenv": "^17.4.2",
+    "node-fetch": "^3.3.2",
+    "openai": "^6.36.0"
+  },
+  "directories": {
+    "test": "tests"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "discoveredCount": 19,
+  "totalRequests": 28,
+  "successfulRequests": 26,
+  "failedRequests": 2,
+  "byService": {
+    "admin": 11,
+    "employee": 16,
+    "project": 2
+  },
+  "byMethod": {
+    "GET": 21,
+    "POST": 8
+  },
+  "discoveredApis": [
+    {
+      "method": "GET",
+      "service": "admin",
+      "endpoint": "/admin/api/v1/User/GetUserEmail"
+    },
+    {
+      "method": "GET",
+      "service": "admin",
+      "endpoint": "/admin/api/v1/FunctionalRole/GetRolesAndDepartments"
+    },
+    {
+      "method": "GET",
+      "service": "admin",
+      "endpoint": "/admin/api/v1/UserRole/GetUserDetailsByUserName/ajay.nallabothula@senecaglobal.com"
+    },
+    {
+      "method": "GET",
+      "service": "admin",
+      "endpoint": "/admin/api/v1/ProficiencyLevel/GetAll"
+    },
+    {
+      "method": "GET",
+      "service": "employee",
+      "endpoint": "/employee/api/v1/AssociateExit/GetAssociatesForExitDashboard/Associate/51/DeliveryDashboard/1"
+    },
+    {
+      "method": "GET",
+      "service": "admin",
+      "endpoint": "/admin/api/v1/Menu/GetMenuDetails/Associate"
+    },
+    {
+      "method": "GET",
+      "service": "employee",
+      "endpoint": "/employee/api/v1/EmployeeSkill/GetByEmployeeId/51/Associate"
+    },
+    {
+      "method": "GET",
+      "service": "admin",
+      "endpoint": "/admin/api/v1/Skill/GetSkillsBySearchString"
+    },
+    {
+      "method": "GET",
+      "service": "employee",
+      "endpoint": "/employee/api/v1/EmployeeSkillWorkFlow/GetEmployeeSkillHistory/51"
+    },
+    {
+      "method": "GET",
+      "service": "employee",
+      "endpoint": "/employee/api/v1/WorkFromHomeAttendance/GetloginStatus/N0252"
+    },
+    {
+      "method": "GET",
+      "service": "project",
+      "endpoint": "/project/api/v1/Project/GetProjectsByEmpId/51"
+    },
+    {
+      "method": "GET",
+      "service": "employee",
+      "endpoint": "/employee/api/v1/BioMetricAttendance/IsDeliveryDepartment/51"
+    },
+    {
+      "method": "POST",
+      "service": "employee",
+      "endpoint": "/employee/api/v1/BioMetricAttendance/GetAttendanceSummaryReport"
+    },
+    {
+      "method": "POST",
+      "service": "employee",
+      "endpoint": "/employee/api/v1/BioMetricAttendance/GetAttendanceDetailReport"
+    },
+    {
+      "method": "POST",
+      "service": "employee",
+      "endpoint": "/employee/api/v1/AttendanceRegularization/GetNotPunchInDates"
+    },
+    {
+      "method": "POST",
+      "service": "employee",
+      "endpoint": "/employee/api/v1/AttendanceRegularization/SaveAttendanceRegularizationDetails"
+    },
+    {
+      "method": "GET",
+      "service": "employee",
+      "endpoint": "/employee/api/v1/AssociateExit/GetByEmployeeId/51"
+    },
+    {
+      "method": "GET",
+      "service": "admin",
+      "endpoint": "/admin/api/v1/Reason/GetVoluntaryExitReasons"
+    },
+    {
+      "method": "POST",
+      "service": "employee",
+      "endpoint": "/employee/api/v1/AssociateExit/Create"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "type": "ui",
+  "feature": "User Login Flow",
+  "rawSteps": "await page.goto('https://rms.senecaglobal.in'); await page.getByRole('button', { name: 'Log in' }).click(); await page.getByRole('textbox', { name: 'Enter your email or phone' }).fill('ajay.nallabothula@senecaglobal.com'); await page.getByRole('button', { name: 'Next' }).click(); await page.getByRole('textbox', { name: 'Enter the password for ajay.' }).fill('process.env.PASSWORD'); await page.getByRole('button', { name: 'Sign in' }).click(); await page.getByRole('button', { name: 'No' }).click(); await page.getByRole('button', { name: 'Account Menu' }).click(); await page.getByRole('menuitem', { name: 'Sign Out' }).click(); await page.getByRole('button', { name: 'Yes' }).click();",
+  "instructions": "Take these raw Playwright steps and convert them into a clean, professional Playwright UI test. Use process.env.PASSWORD for the password field. Separate the login and logout into two distinct parts of the test. Add an assertion to verify the login was successful before signing out. IMPORTANT: Use root URL https://rms.senecaglobal.in (NOT /login/ which returns 404)."
+}

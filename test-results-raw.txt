@@ -1,0 +1,860 @@
+◇ injected env (11) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+◇ injected env (0) from .env // tip: ⌘ enable debugging { debug: true }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+{
+  "config": {
+    "configFile": "/Users/ajaynallabothula/playwright-ai-project/playwright.config.ts",
+    "rootDir": "/Users/ajaynallabothula/playwright-ai-project/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 6
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/ajaynallabothula/playwright-ai-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 6
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/ajaynallabothula/playwright-ai-project/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "test-get-admin-api-v1-functionalrole-getrolesanddepartments.spec.ts",
+      "file": "test-get-admin-api-v1-functionalrole-getrolesanddepartments.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "admin api v1 FunctionalRole GetRolesAndDepartments",
+          "file": "test-get-admin-api-v1-functionalrole-getrolesanddepartments.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /admin/api/v1/FunctionalRole/GetRolesAndDepartments",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7220,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Response Status: 200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:33.140Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b6f3f973621db676e6e9-c12f6965261bbccecfae",
+              "file": "test-get-admin-api-v1-functionalrole-getrolesanddepartments.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-get-admin-api-v1-menu-getmenudetails-associate.spec.ts",
+      "file": "test-get-admin-api-v1-menu-getmenudetails-associate.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "admin api v1 Menu GetMenuDetails Associate",
+          "file": "test-get-admin-api-v1-menu-getmenudetails-associate.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /admin/api/v1/Menu/GetMenuDetails/Associate",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8767,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Response Status: 200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:33.154Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "450cc4bdb52c98d93492-0d0c030bac7f3dbb63ea",
+              "file": "test-get-admin-api-v1-menu-getmenudetails-associate.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-get-admin-api-v1-proficiencylevel-getall.spec.ts",
+      "file": "test-get-admin-api-v1-proficiencylevel-getall.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "admin api v1 ProficiencyLevel GetAll",
+          "file": "test-get-admin-api-v1-proficiencylevel-getall.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /admin/api/v1/ProficiencyLevel/GetAll",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 5871,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Response Status: 200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:32.896Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "2139a7d75ca3be26578b-16edf88f0bbe880f28e1",
+              "file": "test-get-admin-api-v1-proficiencylevel-getall.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-get-admin-api-v1-reason-getvoluntaryexitreasons.spec.ts",
+      "file": "test-get-admin-api-v1-reason-getvoluntaryexitreasons.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "admin api v1 Reason GetVoluntaryExitReasons",
+          "file": "test-get-admin-api-v1-reason-getvoluntaryexitreasons.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /admin/api/v1/Reason/GetVoluntaryExitReasons",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 5586,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Response Status: 200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:33.145Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "846eca8ec92c7162c822-e66593d888011d342156",
+              "file": "test-get-admin-api-v1-reason-getvoluntaryexitreasons.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-get-admin-api-v1-user-getuseremail.spec.ts",
+      "file": "test-get-admin-api-v1-user-getuseremail.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "admin api v1 User GetUserEmail",
+          "file": "test-get-admin-api-v1-user-getuseremail.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /admin/api/v1/User/GetUserEmail",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 4033,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Response Status: 200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:33.206Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "e9b830e74e95a42701d3-9bd3ebb2c08acb90663b",
+              "file": "test-get-admin-api-v1-user-getuseremail.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-get-admin-api-v1-userrole-getuserdetailsbyusername-ajay-nallabot.spec.ts",
+      "file": "test-get-admin-api-v1-userrole-getuserdetailsbyusername-ajay-nallabot.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "admin api v1 UserRole GetUserDetailsByUserName aja",
+          "file": "test-get-admin-api-v1-userrole-getuserdetailsbyusername-ajay-nallabot.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /admin/api/v1/UserRole/GetUserDetailsByUserName/ajay.nallabothula@senecaglobal.com",
+              "ok": true,
+              "tags": [
+                "senecaglobal.com"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 9393,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Response Status: 200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:33.158Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1fe1ce4b3625468fe4e4-f9b28441d75a576f0e96",
+              "file": "test-get-admin-api-v1-userrole-getuserdetailsbyusername-ajay-nallabot.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-get-admin-api-v1-userrole-getuserdetailsbyusername-invalid-user-.spec.ts",
+      "file": "test-get-admin-api-v1-userrole-getuserdetailsbyusername-invalid-user-.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "admin api v1 UserRole GetUserDetailsByUserName inv",
+          "file": "test-get-admin-api-v1-userrole-getuserdetailsbyusername-invalid-user-.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[NEGATIVE] GET /admin/api/v1/UserRole/GetUserDetailsByUserName/invalid.user@example.com",
+              "ok": false,
+              "tags": [
+                "example.com"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "failed",
+                      "duration": 70,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at /Users/ajaynallabothula/playwright-ai-project/tests/test-get-admin-api-v1-userrole-getuserdetailsbyusername-invalid-user-.spec.ts:188:31",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/test-get-admin-api-v1-userrole-getuserdetailsbyusername-invalid-user-.spec.ts",
+                          "column": 31,
+                          "line": 188
+                        },
+                        "snippet": "  186 |\n  187 |     // Rule 4: Write at least two assertions\n> 188 |     expect(response.status()).toBe(401);\n      |                               ^\n  189 |\n  190 |     // Optional: Log response for debugging\n  191 |     console.log(`Response Status: ${response.status()}`);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/test-get-admin-api-v1-userrole-getuserdetailsbyusername-invalid-user-.spec.ts",
+                            "column": 31,
+                            "line": 188
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  186 |\n  187 |     // Rule 4: Write at least two assertions\n> 188 |     expect(response.status()).toBe(401);\n      |                               ^\n  189 |\n  190 |     // Optional: Log response for debugging\n  191 |     console.log(`Response Status: ${response.status()}`);\n    at /Users/ajaynallabothula/playwright-ai-project/tests/test-get-admin-api-v1-userrole-getuserdetailsbyusername-invalid-user-.spec.ts:188:31"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:37.297Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/test-get-admin-api-v1-user-45814-me-invalid-user-example-com/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/test-get-admin-api-v1-user-45814-me-invalid-user-example-com/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/test-get-admin-api-v1-userrole-getuserdetailsbyusername-invalid-user-.spec.ts",
+                        "column": 31,
+                        "line": 188
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "26fba5b2cfea3bfbe962-11d4559ec6110f41e8d2",
+              "file": "test-get-admin-api-v1-userrole-getuserdetailsbyusername-invalid-user-.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-get-employee-api-v1-associateexit-getassociatesforexitdashboard-.spec.ts",
+      "file": "test-get-employee-api-v1-associateexit-getassociatesforexitdashboard-.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "employee api v1 AssociateExit GetAssociatesForExit",
+          "file": "test-get-employee-api-v1-associateexit-getassociatesforexitdashboard-.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /employee/api/v1/AssociateExit/GetAssociatesForExitDashboard/Associate/51/DeliveryDashboard/1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 5505,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Response Status: 200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:38.745Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c882e0b0cf09e3eb0f26-7329872ee4db98688592",
+              "file": "test-get-employee-api-v1-associateexit-getassociatesforexitdashboard-.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-get-employee-api-v1-associateexit-getbyemployeeid-51.spec.ts",
+      "file": "test-get-employee-api-v1-associateexit-getbyemployeeid-51.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "employee api v1 AssociateExit GetByEmployeeId 51",
+          "file": "test-get-employee-api-v1-associateexit-getbyemployeeid-51.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /employee/api/v1/AssociateExit/GetByEmployeeId/51",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 5398,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Response Status: 200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:38.816Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "7d0097ee88562779d3a4-1ca480a6e38dace0a3ea",
+              "file": "test-get-employee-api-v1-associateexit-getbyemployeeid-51.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-get-employee-api-v1-biometricattendance-isdeliverydepartment-51.spec.ts",
+      "file": "test-get-employee-api-v1-biometricattendance-isdeliverydepartment-51.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "employee api v1 BioMetricAttendance IsDeliveryDepa",
+          "file": "test-get-employee-api-v1-biometricattendance-isdeliverydepartment-51.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /employee/api/v1/BioMetricAttendance/IsDeliveryDepartment/51",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 5356,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Response Status: 200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:38.840Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3d873d849df56944db8a-f0b6575274dba7eba09c",
+              "file": "test-get-employee-api-v1-biometricattendance-isdeliverydepartment-51.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-get-employee-api-v1-employeeskill-getbyemployeeid-51-associate.spec.ts",
+      "file": "test-get-employee-api-v1-employeeskill-getbyemployeeid-51-associate.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "employee api v1 EmployeeSkill GetByEmployeeId 51 A",
+          "file": "test-get-employee-api-v1-employeeskill-getbyemployeeid-51-associate.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /employee/api/v1/EmployeeSkill/GetByEmployeeId/51/Associate",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3704,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Response Status: 200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:40.411Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b20121ad2c063e8bb9a2-9a63befdd6a1e7c5cd9d",
+              "file": "test-get-employee-api-v1-employeeskill-getbyemployeeid-51-associate.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-get-project-api-v1-project-getprojectsbyempid-51.spec.ts",
+      "file": "test-get-project-api-v1-project-getprojectsbyempid-51.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "project api v1 Project GetProjectsByEmpId 51",
+          "file": "test-get-project-api-v1-project-getprojectsbyempid-51.spec.ts",
+          "line": 142,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /project/api/v1/Project/GetProjectsByEmpId/51",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 2196,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Response Status: 200\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:41.975Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3acfde0574551d56644a-19b27dbab608356e8cbd",
+              "file": "test-get-project-api-v1-project-getprojectsbyempid-51.spec.ts",
+              "line": 143,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-post-employee-api-v1-biometricattendance-getattendancesummaryrepo.spec.ts",
+      "file": "test-post-employee-api-v1-biometricattendance-getattendancesummaryrepo.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "employee api v1 BioMetricAttendance GetAttendanceS",
+          "file": "test-post-employee-api-v1-biometricattendance-getattendancesummaryrepo.spec.ts",
+          "line": 143,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[NEGATIVE] POST /employee/api/v1/BioMetricAttendance/GetAttendanceSummaryReport",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 5,
+                      "status": "failed",
+                      "duration": 1699,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at /Users/ajaynallabothula/playwright-ai-project/tests/test-post-employee-api-v1-biometricattendance-getattendancesummaryrepo.spec.ts:191:31",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/test-post-employee-api-v1-biometricattendance-getattendancesummaryrepo.spec.ts",
+                          "column": 31,
+                          "line": 191
+                        },
+                        "snippet": "  189 |\n  190 |     // Rule 4: Write at least two assertions\n> 191 |     expect(response.status()).toBe(400);\n      |                               ^\n  192 |\n  193 |     // Optional: Log response for debugging\n  194 |     console.log(`Response Status: ${response.status()}`);"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/test-post-employee-api-v1-biometricattendance-getattendancesummaryrepo.spec.ts",
+                            "column": 31,
+                            "line": 191
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  189 |\n  190 |     // Rule 4: Write at least two assertions\n> 191 |     expect(response.status()).toBe(400);\n      |                               ^\n  192 |\n  193 |     // Optional: Log response for debugging\n  194 |     console.log(`Response Status: ${response.status()}`);\n    at /Users/ajaynallabothula/playwright-ai-project/tests/test-post-employee-api-v1-biometricattendance-getattendancesummaryrepo.spec.ts:191:31"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-22T16:12:42.627Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/test-post-employee-api-v1--3523f--GetAttendanceSummaryReport/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/test-post-employee-api-v1--3523f--GetAttendanceSummaryReport/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/test-post-employee-api-v1-biometricattendance-getattendancesummaryrepo.spec.ts",
+                        "column": 31,
+                        "line": 191
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2a84e1364c0d4de895b4-20bdd1a78487a4fb2986",
+              "file": "test-post-employee-api-v1-biometricattendance-getattendancesummaryrepo.spec.ts",
+              "line": 144,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-05-22T16:12:30.537Z",
+    "duration": 13930.268,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

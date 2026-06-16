@@ -1,0 +1,12 @@
+{
+  "type": "api",
+  "feature": "Proficiency Levels API",
+  "instructions": [
+    "1. Setup: Import { test, expect } from '@playwright/test' and { ENDPOINTS } from '../utils/endpoints'.",
+    "2. Describe block: 'Proficiency Levels API Validations'.",
+    "3. Test: 'Should successfully retrieve all proficiency levels'.",
+    "4. Execution: Send a GET request to ENDPOINTS.GET_PROFICIENCY_LEVELS.",
+    "5. FRAMEWORK RULE: Attach the header 'Authorization': `Bearer ${process.env.AUTH_TOKEN}`.",
+    "6. Assertions: Expect status code 200 and assert that the response JSON is defined."
+  ]
+}

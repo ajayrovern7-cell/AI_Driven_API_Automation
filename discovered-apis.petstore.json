@@ -1,0 +1,365 @@
+[
+  {
+    "name": "Test POST /v2/pet/{petId}/uploadImage",
+    "type": "api",
+    "method": "POST",
+    "service": "pet",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/pet/{petId}/uploadImage",
+    "fullUrl": "https://petstore.swagger.io/v2/pet/{petId}/uploadImage",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.103Z",
+    "description": "uploads an image"
+  },
+  {
+    "name": "Test POST /v2/pet",
+    "type": "api",
+    "method": "POST",
+    "service": "pet",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/pet",
+    "fullUrl": "https://petstore.swagger.io/v2/pet",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": {},
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Add a new pet to the store"
+  },
+  {
+    "name": "Test PUT /v2/pet",
+    "type": "api",
+    "method": "PUT",
+    "service": "pet",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/pet",
+    "fullUrl": "https://petstore.swagger.io/v2/pet",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": {},
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Update an existing pet"
+  },
+  {
+    "name": "Test GET /v2/pet/findByStatus",
+    "type": "api",
+    "method": "GET",
+    "service": "pet",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/pet/findByStatus",
+    "fullUrl": "https://petstore.swagger.io/v2/pet/findByStatus",
+    "queryParams": {
+      "status": ""
+    },
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Finds Pets by status"
+  },
+  {
+    "name": "Test GET /v2/pet/findByTags",
+    "type": "api",
+    "method": "GET",
+    "service": "pet",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/pet/findByTags",
+    "fullUrl": "https://petstore.swagger.io/v2/pet/findByTags",
+    "queryParams": {
+      "tags": ""
+    },
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Finds Pets by tags"
+  },
+  {
+    "name": "Test GET /v2/pet/{petId}",
+    "type": "api",
+    "method": "GET",
+    "service": "pet",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/pet/{petId}",
+    "fullUrl": "https://petstore.swagger.io/v2/pet/{petId}",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Find pet by ID"
+  },
+  {
+    "name": "Test POST /v2/pet/{petId}",
+    "type": "api",
+    "method": "POST",
+    "service": "pet",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/pet/{petId}",
+    "fullUrl": "https://petstore.swagger.io/v2/pet/{petId}",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Updates a pet in the store with form data"
+  },
+  {
+    "name": "Test DELETE /v2/pet/{petId}",
+    "type": "api",
+    "method": "DELETE",
+    "service": "pet",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/pet/{petId}",
+    "fullUrl": "https://petstore.swagger.io/v2/pet/{petId}",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Deletes a pet"
+  },
+  {
+    "name": "Test GET /v2/store/inventory",
+    "type": "api",
+    "method": "GET",
+    "service": "store",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/store/inventory",
+    "fullUrl": "https://petstore.swagger.io/v2/store/inventory",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Returns pet inventories by status"
+  },
+  {
+    "name": "Test POST /v2/store/order",
+    "type": "api",
+    "method": "POST",
+    "service": "store",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/store/order",
+    "fullUrl": "https://petstore.swagger.io/v2/store/order",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": {},
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Place an order for a pet"
+  },
+  {
+    "name": "Test GET /v2/store/order/{orderId}",
+    "type": "api",
+    "method": "GET",
+    "service": "store",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/store/order/{orderId}",
+    "fullUrl": "https://petstore.swagger.io/v2/store/order/{orderId}",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Find purchase order by ID"
+  },
+  {
+    "name": "Test DELETE /v2/store/order/{orderId}",
+    "type": "api",
+    "method": "DELETE",
+    "service": "store",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/store/order/{orderId}",
+    "fullUrl": "https://petstore.swagger.io/v2/store/order/{orderId}",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Delete purchase order by ID"
+  },
+  {
+    "name": "Test POST /v2/user/createWithList",
+    "type": "api",
+    "method": "POST",
+    "service": "user",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/user/createWithList",
+    "fullUrl": "https://petstore.swagger.io/v2/user/createWithList",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": {},
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Creates list of users with given input array"
+  },
+  {
+    "name": "Test GET /v2/user/{username}",
+    "type": "api",
+    "method": "GET",
+    "service": "user",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/user/{username}",
+    "fullUrl": "https://petstore.swagger.io/v2/user/{username}",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Get user by user name"
+  },
+  {
+    "name": "Test PUT /v2/user/{username}",
+    "type": "api",
+    "method": "PUT",
+    "service": "user",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/user/{username}",
+    "fullUrl": "https://petstore.swagger.io/v2/user/{username}",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": {},
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Updated user"
+  },
+  {
+    "name": "Test DELETE /v2/user/{username}",
+    "type": "api",
+    "method": "DELETE",
+    "service": "user",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/user/{username}",
+    "fullUrl": "https://petstore.swagger.io/v2/user/{username}",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Delete user"
+  },
+  {
+    "name": "Test GET /v2/user/login",
+    "type": "api",
+    "method": "GET",
+    "service": "user",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/user/login",
+    "fullUrl": "https://petstore.swagger.io/v2/user/login",
+    "queryParams": {
+      "username": "",
+      "password": ""
+    },
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Logs user into the system"
+  },
+  {
+    "name": "Test GET /v2/user/logout",
+    "type": "api",
+    "method": "GET",
+    "service": "user",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/user/logout",
+    "fullUrl": "https://petstore.swagger.io/v2/user/logout",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Logs out current logged in user session"
+  },
+  {
+    "name": "Test POST /v2/user/createWithArray",
+    "type": "api",
+    "method": "POST",
+    "service": "user",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/user/createWithArray",
+    "fullUrl": "https://petstore.swagger.io/v2/user/createWithArray",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": {},
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Creates list of users with given input array"
+  },
+  {
+    "name": "Test POST /v2/user",
+    "type": "api",
+    "method": "POST",
+    "service": "user",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/user",
+    "fullUrl": "https://petstore.swagger.io/v2/user",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": {},
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Create user"
+  },
+  {
+    "name": "Test POST /v2/pet (Negative)",
+    "type": "api",
+    "method": "POST",
+    "service": "pet",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/pet",
+    "fullUrl": "https://petstore.swagger.io/v2/pet",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": {},
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Add a new pet - Invalid input",
+    "testType": "negative",
+    "expectedStatus": 405
+  },
+  {
+    "name": "Test GET /v2/pet/{petId} (Negative)",
+    "type": "api",
+    "method": "GET",
+    "service": "pet",
+    "baseUrl": "https://petstore.swagger.io",
+    "endpoint": "/v2/pet/{petId}",
+    "fullUrl": "https://petstore.swagger.io/v2/pet/{petId}",
+    "queryParams": {},
+    "headers": {
+      "accept": "application/json"
+    },
+    "body": null,
+    "timestamp": "2026-05-29T15:28:16.111Z",
+    "description": "Find pet by ID - Not Found",
+    "testType": "negative",
+    "expectedStatus": 404
+  }
+]

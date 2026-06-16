@@ -1,0 +1,27 @@
+{
+  "type": "api",
+  "feature": "End-to-End Authentication Flow",
+  "endpoints": {
+    "login": {
+      "method": "POST",
+      "url": "https://rms.senecaglobal.in/api/v1/auth/login",
+      "payload": {
+      }
+    },
+    "logout": {
+      "method": "POST",
+      "url": "https://rms.senecaglobal.in/api/v1/auth/logout" 
+    }
+  },
+  "scenarios": {
+    "e2e_auth": "User can successfully log in, receive a token, and use that token to log out."
+  },
+  "instructions": [
+    "1. Setup: Create a single test inside a test.describe block.",
+    "2. Login Phase: Send a POST request to the login endpoint.",
+    "3. Login Assertions: Assert the status code is 200.",
+    "4. Constraints: Use only Playwright's built-in 'request' fixture. Do not hardcode passwords.",
+    "5. Constraints: Do NOT invent or use undefined constants like 'ENDPOINTS'. Use the raw endpoint string (e.g., '/api/v1/auth/login') directly in the request."
+  ]
+  
+}

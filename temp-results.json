@@ -1,0 +1,246 @@
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+{
+  "config": {
+    "configFile": "/Users/ajaynallabothula/playwright-ai-project/playwright.config.ts",
+    "rootDir": "/Users/ajaynallabothula/playwright-ai-project/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/ajaynallabothula/playwright-ai-project/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/ajaynallabothula/playwright-ai-project/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "petstore/test-get-v2-pet-findbystatus.spec.ts",
+      "file": "petstore/test-get-v2-pet-findbystatus.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "[API] Pet Store - Find Pets by Status",
+          "file": "petstore/test-get-v2-pet-findbystatus.spec.ts",
+          "line": 63,
+          "column": 6,
+          "specs": [
+            {
+              "title": "[POSITIVE] GET /v2/pet/findByStatus - Find pets by available status",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8910,
+                      "error": {
+                        "message": "Error: API should return 700 for valid status.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m700\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                        "stack": "Error: API should return 700 for valid status.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m700\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at /Users/ajaynallabothula/playwright-ai-project/tests/petstore/test-get-v2-pet-findbystatus.spec.ts:118:84",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/petstore/test-get-v2-pet-findbystatus.spec.ts",
+                          "column": 84,
+                          "line": 118
+                        },
+                        "snippet": "  116 |\n  117 |     // RULE 4 - Assertion 1: Expect successful status code\n> 118 |     expect(status, `API should return ${currentExpectedStatus} for valid status.`).toBe(currentExpectedStatus);\n      |                                                                                    ^\n  119 |\n  120 |     // RULE 4 - Assertion 2: Expect response body to be truthy (not empty/null) and typically an array for findByStatus\n  121 |     expect(responseBody, `Response body should not be empty for available pets.`).toBeTruthy();"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/petstore/test-get-v2-pet-findbystatus.spec.ts",
+                            "column": 84,
+                            "line": 118
+                          },
+                          "message": "Error: API should return 700 for valid status.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m700\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  116 |\n  117 |     // RULE 4 - Assertion 1: Expect successful status code\n> 118 |     expect(status, `API should return ${currentExpectedStatus} for valid status.`).toBe(currentExpectedStatus);\n      |                                                                                    ^\n  119 |\n  120 |     // RULE 4 - Assertion 2: Expect response body to be truthy (not empty/null) and typically an array for findByStatus\n  121 |     expect(responseBody, `Response body should not be empty for available pets.`).toBeTruthy();\n    at /Users/ajaynallabothula/playwright-ai-project/tests/petstore/test-get-v2-pet-findbystatus.spec.ts:118:84"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "[POSITIVE] Sending GET request to: https://petstore.swagger.io/v2/pet/findByStatus\n"
+                        },
+                        {
+                          "text": "[POSITIVE] Query Params: {\"status\":\"available\"}\n"
+                        },
+                        {
+                          "text": "[POSITIVE] Headers: {\"accept\":\"application/json\"}\n"
+                        },
+                        {
+                          "text": "[POSITIVE] Response Status: 200 - OK\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T13:23:21.026Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/petstore-test-get-v2-pet-f-6185f-nd-pets-by-available-status/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/petstore-test-get-v2-pet-f-6185f-nd-pets-by-available-status/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/petstore/test-get-v2-pet-findbystatus.spec.ts",
+                        "column": 84,
+                        "line": 118
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b9b81fb0841948b1df7b-ac2aeebd70c7aa525af7",
+              "file": "petstore/test-get-v2-pet-findbystatus.spec.ts",
+              "line": 85,
+              "column": 7
+            },
+            {
+              "title": "[NEGATIVE] GET /v2/pet/findByStatus - Invalid Status Parameter",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 10015,
+                      "error": {
+                        "message": "Error: API should return 400 for invalid status. Actual: 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                        "stack": "Error: API should return 400 for invalid status. Actual: 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at /Users/ajaynallabothula/playwright-ai-project/tests/petstore/test-get-v2-pet-findbystatus.spec.ts:177:104",
+                        "location": {
+                          "file": "/Users/ajaynallabothula/playwright-ai-project/tests/petstore/test-get-v2-pet-findbystatus.spec.ts",
+                          "column": 104,
+                          "line": 177
+                        },
+                        "snippet": "  175 |\n  176 |     // RULE 4 - Assertion 1: Expect an error status code (e.g., 400 Bad Request)\n> 177 |     expect(status, `API should return ${currentExpectedStatus} for invalid status. Actual: ${status}`).toBe(currentExpectedStatus);\n      |                                                                                                        ^\n  178 |\n  179 |     // RULE 4 - Assertion 2: Validate error message exists in the response body\n  180 |     // This assertion will depend on the actual error structure of the API."
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/ajaynallabothula/playwright-ai-project/tests/petstore/test-get-v2-pet-findbystatus.spec.ts",
+                            "column": 104,
+                            "line": 177
+                          },
+                          "message": "Error: API should return 400 for invalid status. Actual: 200\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  175 |\n  176 |     // RULE 4 - Assertion 1: Expect an error status code (e.g., 400 Bad Request)\n> 177 |     expect(status, `API should return ${currentExpectedStatus} for invalid status. Actual: ${status}`).toBe(currentExpectedStatus);\n      |                                                                                                        ^\n  178 |\n  179 |     // RULE 4 - Assertion 2: Validate error message exists in the response body\n  180 |     // This assertion will depend on the actual error structure of the API.\n    at /Users/ajaynallabothula/playwright-ai-project/tests/petstore/test-get-v2-pet-findbystatus.spec.ts:177:104"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "[NEGATIVE] Sending GET request to: https://petstore.swagger.io/v2/pet/findByStatus\n"
+                        },
+                        {
+                          "text": "[NEGATIVE] Query Params: {\"status\":\"unknownStatus\"}\n"
+                        },
+                        {
+                          "text": "[NEGATIVE] Headers: {\"accept\":\"application/json\"}\n"
+                        },
+                        {
+                          "text": "[NEGATIVE] Response Status: 200 - OK\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-01T13:23:21.026Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/petstore-test-get-v2-pet-f-ce3f7----Invalid-Status-Parameter/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/Users/ajaynallabothula/playwright-ai-project/test-results/petstore-test-get-v2-pet-f-ce3f7----Invalid-Status-Parameter/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/ajaynallabothula/playwright-ai-project/tests/petstore/test-get-v2-pet-findbystatus.spec.ts",
+                        "column": 104,
+                        "line": 177
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b9b81fb0841948b1df7b-694b409a002176236dd9",
+              "file": "petstore/test-get-v2-pet-findbystatus.spec.ts",
+              "line": 144,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-06-01T13:23:19.992Z",
+    "duration": 11135.642,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

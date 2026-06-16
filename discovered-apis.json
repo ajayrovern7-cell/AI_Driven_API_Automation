@@ -1,0 +1,437 @@
+[
+  {
+    "name": "Test GET /admin/api/v1/User/GetUserEmail",
+    "type": "api",
+    "method": "GET",
+    "service": "admin",
+    "baseUrl": "https://hrms-admin.senecaglobal.in",
+    "endpoint": "/admin/api/v1/User/GetUserEmail",
+    "fullUrl": "https://hrms-admin.senecaglobal.in/admin/api/v1/User/GetUserEmail",
+    "queryParams": {},
+    "headers": {
+      "username": "",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:26:05.921Z",
+    "description": "Retrieve GetUserEmail from admin service"
+  },
+  {
+    "name": "Test GET /admin/api/v1/FunctionalRole/GetRolesAndDepartments",
+    "type": "api",
+    "method": "GET",
+    "service": "admin",
+    "baseUrl": "https://hrms-admin.senecaglobal.in",
+    "endpoint": "/admin/api/v1/FunctionalRole/GetRolesAndDepartments",
+    "fullUrl": "https://hrms-admin.senecaglobal.in/admin/api/v1/FunctionalRole/GetRolesAndDepartments",
+    "queryParams": {},
+    "headers": {
+      "username": "",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:26:06.290Z",
+    "description": "Retrieve GetRolesAndDepartments from admin service"
+  },
+  {
+    "name": "Test GET /admin/api/v1/UserRole/GetUserDetailsByUserName/ajay.nallabothula@senecaglobal.com",
+    "type": "api",
+    "method": "GET",
+    "service": "admin",
+    "baseUrl": "https://hrms-admin.senecaglobal.in",
+    "endpoint": "/admin/api/v1/UserRole/GetUserDetailsByUserName/ajay.nallabothula@senecaglobal.com",
+    "fullUrl": "https://hrms-admin.senecaglobal.in/admin/api/v1/UserRole/GetUserDetailsByUserName/ajay.nallabothula@senecaglobal.com",
+    "queryParams": {},
+    "headers": {
+      "username": "",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:26:06.296Z",
+    "description": "Retrieve ajay.nallabothula@senecaglobal.com from admin service"
+  },
+  {
+    "name": "Test GET /admin/api/v1/ProficiencyLevel/GetAll",
+    "type": "api",
+    "method": "GET",
+    "service": "admin",
+    "baseUrl": "https://hrms-admin.senecaglobal.in",
+    "endpoint": "/admin/api/v1/ProficiencyLevel/GetAll",
+    "fullUrl": "https://hrms-admin.senecaglobal.in/admin/api/v1/ProficiencyLevel/GetAll",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:26:06.624Z",
+    "description": "Retrieve GetAll from admin service"
+  },
+  {
+    "name": "Test GET /employee/api/v1/AssociateExit/GetAssociatesForExitDashboard/Associate/51/DeliveryDashboard/1",
+    "type": "api",
+    "method": "GET",
+    "service": "employee",
+    "baseUrl": "https://hrms-employee.senecaglobal.in",
+    "endpoint": "/employee/api/v1/AssociateExit/GetAssociatesForExitDashboard/Associate/51/DeliveryDashboard/1",
+    "fullUrl": "https://hrms-employee.senecaglobal.in/employee/api/v1/AssociateExit/GetAssociatesForExitDashboard/Associate/51/DeliveryDashboard/1",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:26:06.642Z",
+    "description": "Retrieve 1 from employee service"
+  },
+  {
+    "name": "Test GET /admin/api/v1/Menu/GetMenuDetails/Associate",
+    "type": "api",
+    "method": "GET",
+    "service": "admin",
+    "baseUrl": "https://hrms-admin.senecaglobal.in",
+    "endpoint": "/admin/api/v1/Menu/GetMenuDetails/Associate",
+    "fullUrl": "https://hrms-admin.senecaglobal.in/admin/api/v1/Menu/GetMenuDetails/Associate",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:26:06.648Z",
+    "description": "Retrieve Associate from admin service"
+  },
+  {
+    "name": "Test GET /employee/api/v1/EmployeeSkill/GetByEmployeeId/51/Associate",
+    "type": "api",
+    "method": "GET",
+    "service": "employee",
+    "baseUrl": "https://hrms-employee.senecaglobal.in",
+    "endpoint": "/employee/api/v1/EmployeeSkill/GetByEmployeeId/51/Associate",
+    "fullUrl": "https://hrms-employee.senecaglobal.in/employee/api/v1/EmployeeSkill/GetByEmployeeId/51/Associate",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:26:17.343Z",
+    "description": "Retrieve Associate from employee service"
+  },
+  {
+    "name": "Test GET /admin/api/v1/Skill/GetSkillsBySearchString",
+    "type": "api",
+    "method": "GET",
+    "service": "admin",
+    "baseUrl": "https://hrms-admin.senecaglobal.in",
+    "endpoint": "/admin/api/v1/Skill/GetSkillsBySearchString",
+    "fullUrl": "https://hrms-admin.senecaglobal.in/admin/api/v1/Skill/GetSkillsBySearchString?skillsearchstring=sji",
+    "queryParams": {
+      "skillsearchstring": "sji"
+    },
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:26:26.447Z",
+    "description": "Retrieve GetSkillsBySearchString from admin service"
+  },
+  {
+    "name": "Test GET /employee/api/v1/EmployeeSkillWorkFlow/GetEmployeeSkillHistory/51",
+    "type": "api",
+    "method": "GET",
+    "service": "employee",
+    "baseUrl": "https://hrms-employee.senecaglobal.in",
+    "endpoint": "/employee/api/v1/EmployeeSkillWorkFlow/GetEmployeeSkillHistory/51",
+    "fullUrl": "https://hrms-employee.senecaglobal.in/employee/api/v1/EmployeeSkillWorkFlow/GetEmployeeSkillHistory/51?ID=3023",
+    "queryParams": {
+      "ID": "3023"
+    },
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:26:54.030Z",
+    "description": "Retrieve 51 from employee service"
+  },
+  {
+    "name": "Test GET /employee/api/v1/WorkFromHomeAttendance/GetloginStatus/N0252",
+    "type": "api",
+    "method": "GET",
+    "service": "employee",
+    "baseUrl": "https://hrms-employee.senecaglobal.in",
+    "endpoint": "/employee/api/v1/WorkFromHomeAttendance/GetloginStatus/N0252",
+    "fullUrl": "https://hrms-employee.senecaglobal.in/employee/api/v1/WorkFromHomeAttendance/GetloginStatus/N0252",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:27:04.036Z",
+    "description": "Retrieve N0252 from employee service"
+  },
+  {
+    "name": "Test GET /project/api/v1/Project/GetProjectsByEmpId/51",
+    "type": "api",
+    "method": "GET",
+    "service": "project",
+    "baseUrl": "https://hrms-project.senecaglobal.in",
+    "endpoint": "/project/api/v1/Project/GetProjectsByEmpId/51",
+    "fullUrl": "https://hrms-project.senecaglobal.in/project/api/v1/Project/GetProjectsByEmpId/51",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:27:04.038Z",
+    "description": "Retrieve 51 from project service"
+  },
+  {
+    "name": "Test GET /employee/api/v1/BioMetricAttendance/IsDeliveryDepartment/51",
+    "type": "api",
+    "method": "GET",
+    "service": "employee",
+    "baseUrl": "https://hrms-employee.senecaglobal.in",
+    "endpoint": "/employee/api/v1/BioMetricAttendance/IsDeliveryDepartment/51",
+    "fullUrl": "https://hrms-employee.senecaglobal.in/employee/api/v1/BioMetricAttendance/IsDeliveryDepartment/51",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:27:06.188Z",
+    "description": "Retrieve 51 from employee service"
+  },
+  {
+    "name": "Test POST /employee/api/v1/BioMetricAttendance/GetAttendanceSummaryReport",
+    "type": "api",
+    "method": "POST",
+    "service": "employee",
+    "baseUrl": "https://hrms-employee.senecaglobal.in",
+    "endpoint": "/employee/api/v1/BioMetricAttendance/GetAttendanceSummaryReport",
+    "fullUrl": "https://hrms-employee.senecaglobal.in/employee/api/v1/BioMetricAttendance/GetAttendanceSummaryReport",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*",
+      "content-type": "application/json"
+    },
+    "body": {
+      "FromDate": "2026-05-01",
+      "ToDate": "2026-05-26",
+      "EmployeeName": "ajay nallabothula",
+      "EmployeeCode": "N0252",
+      "EmployeeId": 51,
+      "ManagerName": "ajay nallabothula",
+      "RoleName": "Associate"
+    },
+    "timestamp": "2026-05-26T09:27:06.192Z",
+    "description": "Create/Submit GetAttendanceSummaryReport from employee service"
+  },
+  {
+    "name": "Test POST /employee/api/v1/BioMetricAttendance/GetAttendanceDetailReport",
+    "type": "api",
+    "method": "POST",
+    "service": "employee",
+    "baseUrl": "https://hrms-employee.senecaglobal.in",
+    "endpoint": "/employee/api/v1/BioMetricAttendance/GetAttendanceDetailReport",
+    "fullUrl": "https://hrms-employee.senecaglobal.in/employee/api/v1/BioMetricAttendance/GetAttendanceDetailReport",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*",
+      "content-type": "application/json"
+    },
+    "body": {
+      "EmployeeName": "Ajay Nallabothula",
+      "EmployeeCode": "N0252",
+      "FromDate": "2026-05-01",
+      "ToDate": "2026-05-26",
+      "ProjectId": 0
+    },
+    "timestamp": "2026-05-26T09:27:13.005Z",
+    "description": "Create/Submit GetAttendanceDetailReport from employee service"
+  },
+  {
+    "name": "Test POST /employee/api/v1/AttendanceRegularization/GetNotPunchInDates",
+    "type": "api",
+    "method": "POST",
+    "service": "employee",
+    "baseUrl": "https://hrms-employee.senecaglobal.in",
+    "endpoint": "/employee/api/v1/AttendanceRegularization/GetNotPunchInDates",
+    "fullUrl": "https://hrms-employee.senecaglobal.in/employee/api/v1/AttendanceRegularization/GetNotPunchInDates",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*",
+      "content-type": "application/json"
+    },
+    "body": {
+      "associateId": "N0252",
+      "fromDate": "2026-05-01",
+      "toDate": "2026-05-26"
+    },
+    "timestamp": "2026-05-26T09:27:16.691Z",
+    "description": "Create/Submit GetNotPunchInDates from employee service"
+  },
+  {
+    "name": "Test POST /employee/api/v1/AttendanceRegularization/SaveAttendanceRegularizationDetails",
+    "type": "api",
+    "method": "POST",
+    "service": "employee",
+    "baseUrl": "https://hrms-employee.senecaglobal.in",
+    "endpoint": "/employee/api/v1/AttendanceRegularization/SaveAttendanceRegularizationDetails",
+    "fullUrl": "https://hrms-employee.senecaglobal.in/employee/api/v1/AttendanceRegularization/SaveAttendanceRegularizationDetails",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*",
+      "content-type": "application/json"
+    },
+    "body": [
+      {
+        "Location": "WFH",
+        "RegularizationAppliedDate": "2026-05-19",
+        "InTime": "09:00",
+        "OutTime": "18:00",
+        "Remarks": "",
+        "RemarksByRM": null,
+        "SubmittedTo": 28,
+        "SubmittedBy": "N0252"
+      },
+      {
+        "Location": "WFO",
+        "RegularizationAppliedDate": "2026-05-21",
+        "InTime": "14:41",
+        "OutTime": "18:00",
+        "Remarks": "Punches Not In Pair",
+        "RemarksByRM": null,
+        "SubmittedTo": 28,
+        "SubmittedBy": "N0252"
+      },
+      {
+        "Location": "WFO",
+        "RegularizationAppliedDate": "2026-05-26",
+        "InTime": "14:05",
+        "OutTime": "18:00",
+        "Remarks": "Punches Not In Pair",
+        "RemarksByRM": null,
+        "SubmittedTo": 28,
+        "SubmittedBy": "N0252"
+      }
+    ],
+    "timestamp": "2026-05-26T09:27:22.173Z",
+    "description": "Create/Submit SaveAttendanceRegularizationDetails from employee service"
+  },
+  {
+    "name": "Test GET /employee/api/v1/AssociateExit/GetByEmployeeId/51",
+    "type": "api",
+    "method": "GET",
+    "service": "employee",
+    "baseUrl": "https://hrms-employee.senecaglobal.in",
+    "endpoint": "/employee/api/v1/AssociateExit/GetByEmployeeId/51",
+    "fullUrl": "https://hrms-employee.senecaglobal.in/employee/api/v1/AssociateExit/GetByEmployeeId/51?isDecryptReq=true",
+    "queryParams": {
+      "isDecryptReq": "true"
+    },
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:27:29.183Z",
+    "description": "Retrieve 51 from employee service"
+  },
+  {
+    "name": "Test GET /admin/api/v1/Reason/GetVoluntaryExitReasons",
+    "type": "api",
+    "method": "GET",
+    "service": "admin",
+    "baseUrl": "https://hrms-admin.senecaglobal.in",
+    "endpoint": "/admin/api/v1/Reason/GetVoluntaryExitReasons",
+    "fullUrl": "https://hrms-admin.senecaglobal.in/admin/api/v1/Reason/GetVoluntaryExitReasons",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*"
+    },
+    "body": null,
+    "timestamp": "2026-05-26T09:27:29.184Z",
+    "description": "Retrieve GetVoluntaryExitReasons from admin service"
+  },
+  {
+    "name": "Test POST /employee/api/v1/AssociateExit/Create",
+    "type": "api",
+    "method": "POST",
+    "service": "employee",
+    "baseUrl": "https://hrms-employee.senecaglobal.in",
+    "endpoint": "/employee/api/v1/AssociateExit/Create",
+    "fullUrl": "https://hrms-employee.senecaglobal.in/employee/api/v1/AssociateExit/Create",
+    "queryParams": {},
+    "headers": {
+      "username": "ajay.nallabothula@senecaglobal.com",
+      "accept": "application/json, text/plain, */*",
+      "content-type": "application/json"
+    },
+    "body": {
+      "AssociateExitId": 0,
+      "AssociateAbscondId": 0,
+      "SubmitType": null,
+      "ExitTypeId": 1,
+      "ExitType": null,
+      "ProjectId": 29,
+      "ProjectName": "Talent Pool - Testing",
+      "EmployeeId": 51,
+      "ReasonId": 10,
+      "ExitCause": null,
+      "ReasonDetail": "no",
+      "ExitDate": "2026-07-24",
+      "ResignationRecommendation": null,
+      "RehireEligibility": null,
+      "RehireEligibilityDetail": null,
+      "TransitionRequired": null,
+      "ImpactOnClientDelivery": null,
+      "ImpactOnClientDeliveryDetail": null,
+      "LegalExit": null,
+      "Status": null,
+      "StatusDesc": null,
+      "ResignationDate": "2026-05-26",
+      "AssociateRemarks": "no",
+      "CalculatedExitDate": "2026-07-24",
+      "EmployeeCode": "N0252",
+      "EmployeeName": "Ajay Nallabothula",
+      "DateOfJoin": "09/02/2013",
+      "Gender": "Male",
+      "Designation": "QA Analyst",
+      "Grade": "G2 - A",
+      "Department": "Delivery",
+      "Technology": null,
+      "ReportingManagerId": 214,
+      "ProgramManagerId": 214,
+      "ReportingManager": "Raja Nama",
+      "TotalExperience": 12.08,
+      "ExperiencePriorSG": 0,
+      "DepartmentId": 1,
+      "ProgramManager": "Raja Nama",
+      "WithdrawReason": null,
+      "Quarter": null,
+      "ActualExitDate": "0001-01-01T00:00:00",
+      "FinancialYear": null,
+      "ServiceWithSG": 12.08,
+      "HRAId": null,
+      "Tenure": null,
+      "NoticePeriodInDays": 59,
+      "BloodGroup": "A+",
+      "LeadId": 214,
+      "Lead": "Raja Nama",
+      "AssociateAllocationId": 8848
+    },
+    "timestamp": "2026-05-26T09:27:50.655Z",
+    "description": "Create/Submit Create from employee service"
+  }
+]
